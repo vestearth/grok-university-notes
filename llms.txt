@@ -1,0 +1,33 @@
+# Grok University Notes
+
+> Unofficial personal study notes from Grok University. Not official course material.
+
+- Snapshot date: 2026-12-13
+- Human site: https://vestearth.github.io/grok-university-notes/
+- Catalog JSON: https://vestearth.github.io/grok-university-notes/data/catalog.json
+- Full notes JSON: https://vestearth.github.io/grok-university-notes/data/notes.json
+- Source catalog: https://learn.grok.com/catalog
+
+## Notes
+- [AI Adoption Maturity Model](https://vestearth.github.io/grok-university-notes/notes/ai-adoption-maturity-model.md): บทความสาธารณะ
+- [AI Durable Skills Framework](https://vestearth.github.io/grok-university-notes/notes/ai-durable-skills-framework.md): บทความสาธารณะ: โครงสร้างและตัวอย่าง
+- [AI Foundations](https://vestearth.github.io/grok-university-notes/notes/ai-foundations.md): อ่านครบ 6 บทในแท็บ Read it รวม Spotting hallucinations; ไม่ทำ quiz
+- [Coding Agents](https://vestearth.github.io/grok-university-notes/notes/coding-agents.md): อ่านครบ 7 บทในแท็บ Read it!; ไม่ได้ดูวิดีโอเต็ม
+- [Directing Agents](https://vestearth.github.io/grok-university-notes/notes/directing-agents.md): อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz
+- [Getting Started With Grok Build](https://vestearth.github.io/grok-university-notes/notes/getting-started-with-grok-build.md): อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz
+- [Cloud Agents and Automations](https://vestearth.github.io/grok-university-notes/notes/cloud-agents-and-automations.md): อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม
+- [Grok Build for Admins](https://vestearth.github.io/grok-university-notes/notes/grok-build-for-admins.md): อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม
+- [Model Selection and Token Efficiency](https://vestearth.github.io/grok-university-notes/notes/model-selection-and-token-efficiency.md): อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม
+- [Rules, Skills, and MCPs](https://vestearth.github.io/grok-university-notes/notes/rules-skills-and-mcps.md): อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม
+- [Getting Started With Grok Bot in 5 Steps](https://vestearth.github.io/grok-university-notes/notes/getting-started-with-grok-bot-in-5-steps.md): บทความสาธารณะ: ทั้งห้าขั้น
+- [Grok Bot Best Practices](https://vestearth.github.io/grok-university-notes/notes/grok-bot-best-practices.md): บทความสาธารณะ
+- [Introduction to Grok Bot](https://vestearth.github.io/grok-university-notes/notes/introduction-to-grok-bot.md): อ่าน 16 บทเนื้อหาที่แสดงในระบบ; ไม่ทำ quiz หรือรับ badge
+- [Meet Grok Bot: Your Team of AI Agents](https://vestearth.github.io/grok-university-notes/notes/meet-grok-bot.md): อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม
+- [Grok Bot for Admins](https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-admins.md): อ่าน Session notes ผู้สอนและเอกสารควบคุมเครือข่าย; ไม่ได้ดูวิดีโอเต็ม
+- [Grok Bot for Enterprise Teams](https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-enterprise-teams.md): อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม
+- [Ship Code at Scale with Grok Bot and Cursor](https://vestearth.github.io/grok-university-notes/notes/ship-code-at-scale.md): อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม
+- [Grok Bot for Customer Support](https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-customer-support.md): อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม
+- [Grok Bot for Financial Services](https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-financial-services.md): อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม
+- [Grok Bot for GTM](https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-gtm.md): อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม
+- [Grok Bot for Marketing](https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-marketing.md): อ่าน 15 หน้าบทเรียนรวมคำแนะนำแบบฝึก 4 หน้า; ไม่ทำแบบฝึกหรือ quiz
+- [SpaceXSI for Higher Education](https://vestearth.github.io/grok-university-notes/notes/spacexsi-for-higher-education.md): อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม

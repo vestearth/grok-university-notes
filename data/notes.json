@@ -1,0 +1,604 @@
+{
+  "title": "Grok University Notes",
+  "snapshot_date": "2026-12-13",
+  "items": [
+    {
+      "id": "ai-adoption-maturity-model",
+      "title": "AI Adoption Maturity Model",
+      "track": "AI Fluency",
+      "reading_scope": "บทความสาธารณะ",
+      "key_points": [
+        "แยกความพร้อม (เวลา สิทธิ์เข้าถึง และความตั้งใจ) ออกจากความสามารถ (ตั้งโจทย์ ให้บริบท และตัดสินผล)",
+        "บทความแบ่งการใช้ AI เป็นช่วยระหว่างลงมือ ส่งงานย่อย คุมงานหลายรอบ มอบหมายงานที่มีเกณฑ์ตรวจรับ และประสานหลาย agent ภายใต้ข้อจำกัด",
+        "ใช้เป็นภาษาคุยเรื่องพฤติกรรมรายงาน ไม่ใช่คะแนนของคนทั้งคนหรือหลักฐาน ROI"
+      ],
+      "markdown": "# AI Adoption Maturity Model\n\n**สาย:** AI Fluency  \n**ขอบเขตที่อ่าน:** บทความสาธารณะ\n\n## สาระสำคัญ\n\n- แยกความพร้อม (เวลา สิทธิ์เข้าถึง และความตั้งใจ) ออกจากความสามารถ (ตั้งโจทย์ ให้บริบท และตัดสินผล)\n- บทความแบ่งการใช้ AI เป็นช่วยระหว่างลงมือ ส่งงานย่อย คุมงานหลายรอบ มอบหมายงานที่มีเกณฑ์ตรวจรับ และประสานหลาย agent ภายใต้ข้อจำกัด\n- ใช้เป็นภาษาคุยเรื่องพฤติกรรมรายงาน ไม่ใช่คะแนนของคนทั้งคนหรือหลักฐาน ROI\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/ai-adoption-maturity-model)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/article/ai-adoption-maturity-model)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/ai-adoption-maturity-model.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/ai-adoption-maturity-model.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/ai-adoption-maturity-model"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/article/ai-adoption-maturity-model"
+        }
+      ]
+    },
+    {
+      "id": "ai-durable-skills-framework",
+      "title": "AI Durable Skills Framework",
+      "track": "AI Fluency",
+      "reading_scope": "บทความสาธารณะ: โครงสร้างและตัวอย่าง",
+      "key_points": [
+        "แยกความชำนาญเฉพาะ UI ออกจากทักษะข้ามเครื่องมือ",
+        "AI Thinking ครอบคลุมเหตุผล ความรับผิดชอบและการปรับตัว ส่วน AI Fluency ครอบคลุมการมอบหมาย บริบท การตรวจผล และการเดินงาน",
+        "นิยามทักษะเป็นพฤติกรรมที่ทดสอบได้ ไม่วัดจากการรู้คำศัพท์หรือ badge"
+      ],
+      "markdown": "# AI Durable Skills Framework\n\n**สาย:** AI Fluency  \n**ขอบเขตที่อ่าน:** บทความสาธารณะ: โครงสร้างและตัวอย่าง\n\n## สาระสำคัญ\n\n- แยกความชำนาญเฉพาะ UI ออกจากทักษะข้ามเครื่องมือ\n- AI Thinking ครอบคลุมเหตุผล ความรับผิดชอบและการปรับตัว ส่วน AI Fluency ครอบคลุมการมอบหมาย บริบท การตรวจผล และการเดินงาน\n- นิยามทักษะเป็นพฤติกรรมที่ทดสอบได้ ไม่วัดจากการรู้คำศัพท์หรือ badge\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/ai-durable-skills-framework)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/article/ai-durable-skills-framework)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/ai-durable-skills-framework.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/ai-durable-skills-framework.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/ai-durable-skills-framework"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/article/ai-durable-skills-framework"
+        }
+      ]
+    },
+    {
+      "id": "ai-foundations",
+      "title": "AI Foundations",
+      "track": "AI Fluency",
+      "reading_scope": "อ่านครบ 6 บทในแท็บ Read it รวม Spotting hallucinations; ไม่ทำ quiz",
+      "key_points": [
+        "โมเดลให้ผลต่างกันได้แม้โจทย์เหมือนเดิม และความมั่นใจของคำตอบไม่ใช่หลักฐาน ในบท Spotting hallucinations ตัวอย่างคือ method ที่ชื่อดูเข้ากับไลบรารีแต่ไม่มีจริง, import ผิดแพ็กเกจ และ config ที่ไม่มีผล ให้เทียบกับ docs ของเวอร์ชันจริง แล้วส่งผลรันหรือ error กลับเป็นหลักฐาน แยกงานนับหรืองานคำนวณแบบเป๊ะให้โปรแกรมทำ",
+        "บริบทคือสิ่งที่โมเดลเห็นในรอบนั้น รวมไฟล์ ผลเครื่องมือ และประวัติตามที่แอปส่งเข้าไป ควรแยก input, cached input และ output ในการวัด",
+        "โมเดลเสนอคำขอใช้เครื่องมือ แต่แอปเป็นผู้ตรวจและรัน; agent ทำวงจรเลือกเครื่องมือ อ่านผล และหยุดตามเกณฑ์"
+      ],
+      "markdown": "# AI Foundations\n\n**สาย:** AI Fluency  \n**ขอบเขตที่อ่าน:** อ่านครบ 6 บทในแท็บ Read it รวม Spotting hallucinations; ไม่ทำ quiz\n\n## สาระสำคัญ\n\n- โมเดลให้ผลต่างกันได้แม้โจทย์เหมือนเดิม และความมั่นใจของคำตอบไม่ใช่หลักฐาน ในบท Spotting hallucinations ตัวอย่างคือ method ที่ชื่อดูเข้ากับไลบรารีแต่ไม่มีจริง, import ผิดแพ็กเกจ และ config ที่ไม่มีผล ให้เทียบกับ docs ของเวอร์ชันจริง แล้วส่งผลรันหรือ error กลับเป็นหลักฐาน แยกงานนับหรืองานคำนวณแบบเป๊ะให้โปรแกรมทำ\n- บริบทคือสิ่งที่โมเดลเห็นในรอบนั้น รวมไฟล์ ผลเครื่องมือ และประวัติตามที่แอปส่งเข้าไป ควรแยก input, cached input และ output ในการวัด\n- โมเดลเสนอคำขอใช้เครื่องมือ แต่แอปเป็นผู้ตรวจและรัน; agent ทำวงจรเลือกเครื่องมือ อ่านผล และหยุดตามเกณฑ์\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/ai-foundations)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/ai-foundations/topics/intro-to-ai-models?page=1)\n- [หลักฐานประกอบ 2](https://docs.grok.com/build/agents-window/learn)\n- [บท Spotting hallucinations](https://learn.grok.com/learn/course/ai-foundations/topics/spotting-hallucinations?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/ai-foundations.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/ai-foundations.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/ai-foundations"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/course/ai-foundations/topics/intro-to-ai-models?page=1"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://docs.grok.com/build/agents-window/learn"
+        },
+        {
+          "label": "บท Spotting hallucinations",
+          "url": "https://learn.grok.com/learn/course/ai-foundations/topics/spotting-hallucinations?page=1"
+        }
+      ]
+    },
+    {
+      "id": "coding-agents",
+      "title": "Coding Agents",
+      "track": "Grok Build",
+      "reading_scope": "อ่านครบ 7 บทในแท็บ Read it!; ไม่ได้ดูวิดีโอเต็ม",
+      "key_points": [
+        "เริ่มด้วยแผนที่ codebase จากไฟล์จริง ก่อนแบ่งงานเป็นช่วงที่ตรวจรับได้",
+        "ให้ agent เสนอและพิสูจน์สมมติฐานเมื่อแก้บั๊ก ดู diff ทั้งชุดก่อนขอ peer review",
+        "CI ผ่านไม่รับรองว่าจับ edge case ได้หรือไม่เกิดการทำ logic ซ้ำ ใช้มาตรฐานเดียวกับโค้ดของคน",
+        "เมื่อรู้ชื่อ symbol ให้ค้นตรงเพื่อยืนยัน แล้วใช้ semantic search เพื่อทำแผนที่ส่วนที่ยังไม่รู้; หั่นแผนเป็น milestone ที่มีคำสั่งตรวจ และเริ่ม debug จากกรณีเล็กสุดที่ทำซ้ำอาการได้"
+      ],
+      "markdown": "# Coding Agents\n\n**สาย:** Grok Build  \n**ขอบเขตที่อ่าน:** อ่านครบ 7 บทในแท็บ Read it!; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- เริ่มด้วยแผนที่ codebase จากไฟล์จริง ก่อนแบ่งงานเป็นช่วงที่ตรวจรับได้\n- ให้ agent เสนอและพิสูจน์สมมติฐานเมื่อแก้บั๊ก ดู diff ทั้งชุดก่อนขอ peer review\n- CI ผ่านไม่รับรองว่าจับ edge case ได้หรือไม่เกิดการทำ logic ซ้ำ ใช้มาตรฐานเดียวกับโค้ดของคน\n\n- เมื่อรู้ชื่อ symbol ให้ค้นตรงเพื่อยืนยัน แล้วใช้ semantic search เพื่อทำแผนที่ส่วนที่ยังไม่รู้; หั่นแผนเป็น milestone ที่มีคำสั่งตรวจ และเริ่ม debug จากกรณีเล็กสุดที่ทำซ้ำอาการได้\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/coding-agents)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/coding-agents/coding-agents/reviewing-and-testing-code?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/coding-agents.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/coding-agents.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/coding-agents"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/course/coding-agents/coding-agents/reviewing-and-testing-code?page=1"
+        }
+      ]
+    },
+    {
+      "id": "directing-agents",
+      "title": "Directing Agents",
+      "track": "Grok Build",
+      "reading_scope": "อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz",
+      "key_points": [
+        "ส่งไฟล์หรือผลเทสต์ที่จำเป็นแทนให้ agent ค้นทั้ง repo",
+        "เลือก pipeline สำหรับงานที่ต้องรอผลก่อนหน้า และใช้ coordinator กับงานที่แยกเจ้าของและ interface ได้",
+        "Multitask ของ Grok Build ใช้ checkout ร่วมเป็นค่าเริ่มต้น พอมีโอกาสแก้ไฟล์ชนกันให้แยก worktree และตรวจผลรวม",
+        "เมื่อ context โต ให้ย้ายที่ checkpoint พร้อม root cause ที่ยืนยันแล้วและแผนปัจจุบัน ไม่เอางานครั้งเดียวมาทำเป็น skill และทดสอบ skill ก่อนแชร์ใน repo"
+      ],
+      "markdown": "# Directing Agents\n\n**สาย:** Grok Build  \n**ขอบเขตที่อ่าน:** อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz\n\n## สาระสำคัญ\n\n- ส่งไฟล์หรือผลเทสต์ที่จำเป็นแทนให้ agent ค้นทั้ง repo\n- เลือก pipeline สำหรับงานที่ต้องรอผลก่อนหน้า และใช้ coordinator กับงานที่แยกเจ้าของและ interface ได้\n- Multitask ของ Grok Build ใช้ checkout ร่วมเป็นค่าเริ่มต้น พอมีโอกาสแก้ไฟล์ชนกันให้แยก worktree และตรวจผลรวม\n\n- เมื่อ context โต ให้ย้ายที่ checkpoint พร้อม root cause ที่ยืนยันแล้วและแผนปัจจุบัน ไม่เอางานครั้งเดียวมาทำเป็น skill และทดสอบ skill ก่อนแชร์ใน repo\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/directing-agents)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/choose-how-to-split-a-task-across-agents?page=1)\n- [หลักฐานประกอบ 2](https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/run-a-task-with-multitask-and-review-the-result?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/directing-agents.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/directing-agents.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/directing-agents"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/choose-how-to-split-a-task-across-agents?page=1"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/run-a-task-with-multitask-and-review-the-result?page=1"
+        }
+      ]
+    },
+    {
+      "id": "getting-started-with-grok-build",
+      "title": "Getting Started With Grok Build",
+      "track": "Grok Build",
+      "reading_scope": "อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz",
+      "key_points": [
+        "ใช้ Ask ทำความเข้าใจโค้ด, Plan ตกลงขอบเขตและเทสต์, Debug เก็บหลักฐาน, Multitask แบ่งงานที่เหมาะ และ default เมื่อตกลงให้แก้จริง",
+        "โหมดที่ใช้ไม่ใช่ชื่อโมเดลหรือสิทธิ์ เพราะเป็นคนละตัวควบคุม",
+        "ใช้ checkpoint และตรวจ diff ก่อนรับงาน ถ้าข้อสมมติเปลี่ยนให้หยุดและชี้ทางใหม่ก่อนแก้ต่อ",
+        "เริ่มใน codebase ที่คุ้นด้วยงานเดียวที่ตรวจผลได้ งานแก้หนึ่งบรรทัดอาจทำเองเร็วกว่า ในตัวอย่างปิดคอร์สเก็บเฉพาะการแก้ที่ตรง scope กับเทสต์ และตัด diff ที่ไม่เกี่ยวออก"
+      ],
+      "markdown": "# Getting Started With Grok Build\n\n**สาย:** Grok Build  \n**ขอบเขตที่อ่าน:** อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz\n\n## สาระสำคัญ\n\n- ใช้ Ask ทำความเข้าใจโค้ด, Plan ตกลงขอบเขตและเทสต์, Debug เก็บหลักฐาน, Multitask แบ่งงานที่เหมาะ และ default เมื่อตกลงให้แก้จริง\n- โหมดที่ใช้ไม่ใช่ชื่อโมเดลหรือสิทธิ์ เพราะเป็นคนละตัวควบคุม\n- ใช้ checkpoint และตรวจ diff ก่อนรับงาน ถ้าข้อสมมติเปลี่ยนให้หยุดและชี้ทางใหม่ก่อนแก้ต่อ\n\n- เริ่มใน codebase ที่คุ้นด้วยงานเดียวที่ตรวจผลได้ งานแก้หนึ่งบรรทัดอาจทำเองเร็วกว่า ในตัวอย่างปิดคอร์สเก็บเฉพาะการแก้ที่ตรง scope กับเทสต์ และตัด diff ที่ไม่เกี่ยวออก\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/getting-started-with-grok-build)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/match-the-mode-to-the-task?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/getting-started-with-grok-build.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/getting-started-with-grok-build.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/getting-started-with-grok-build"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/match-the-mode-to-the-task?page=1"
+        }
+      ]
+    },
+    {
+      "id": "cloud-agents-and-automations",
+      "title": "Cloud Agents and Automations",
+      "track": "Grok Build",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "key_points": [
+        "หาขอบเขตและข้อสงสัยด้วย session โต้ตอบก่อน แล้วส่งงานที่ตรงไปตรงมาและทดสอบได้ให้ cloud agent",
+        "VM และ checkout แยกกันลดการเขียนชนระหว่างทำ แต่ไม่ขจัด conflict ตอนรวม",
+        "แยก trigger, instructions, model, memory และเครื่องมือของ automation เริ่มจากรายงานก่อนขอสิทธิ์ทำงานเขียน"
+      ],
+      "markdown": "# Cloud Agents and Automations\n\n**สาย:** Grok Build  \n**ขอบเขตที่อ่าน:** อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- หาขอบเขตและข้อสงสัยด้วย session โต้ตอบก่อน แล้วส่งงานที่ตรงไปตรงมาและทดสอบได้ให้ cloud agent\n- VM และ checkout แยกกันลดการเขียนชนระหว่างทำ แต่ไม่ขจัด conflict ตอนรวม\n- แยก trigger, instructions, model, memory และเครื่องมือของ automation เริ่มจากรายงานก่อนขอสิทธิ์ทำงานเขียน\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/cloud-agents-and-automations-building-a-self-driving-codebase)\n- [หลักฐานประกอบ 1 · Session notes](https://learn.grok.com/learn/course/cloud-agents-and-automations-building-a-self-driving-codebase/watch-the-recorded-webinar/session-notes?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/cloud-agents-and-automations.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/cloud-agents-and-automations.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/cloud-agents-and-automations-building-a-self-driving-codebase"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/cloud-agents-and-automations-building-a-self-driving-codebase/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    },
+    {
+      "id": "grok-build-for-admins",
+      "title": "Grok Build for Admins",
+      "track": "Grok Build",
+      "reading_scope": "อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม",
+      "key_points": [
+        "ตั้งฐานฝั่งองค์กรที่การเก็บข้อมูลและตัวตนก่อน: Session notes ระบุว่า Enterprise เปิด Privacy Mode โดยค่าเริ่มต้น และแนะนำ SSO, การจัดการบัญชีด้วย SCIM และการจำกัด Team ID บนอุปกรณ์บริษัทผ่าน MDM",
+        "เมื่อค่า Team กับ Group ชนกัน บทเรียนระบุว่าใช้ค่าที่เปิดกว้างกว่า เช่น วงเงินสูงสุดและชุดโมเดลรวม ตั้ง Team ให้แคบแล้วเพิ่มเฉพาะกลุ่มที่ต้องใช้ รวมถึงคุม model variant ตาม effort, fast mode หรือ context",
+        "Hard limit หยุดการใช้ ส่วน soft limit แจ้งเตือน อย่าทดสอบแค่หน้าตั้งค่า ให้ทดสอบผลจริงด้วยบัญชีสมาชิก",
+        "แยกสิ่งที่ต้องขออนุมัติ (run mode), สิ่งที่รันได้จริง (sandbox), เครื่องมือภายนอก (MCP) และเงื่อนไขที่ hooks บังคับได้; Cloud Agents มีนโยบาย repo, retention และ network egress ของตัวเอง",
+        "Audit log ใช้ดูเหตุการณ์แอดมินและความปลอดภัย ส่วน hooks, OpenTelemetry และ admin API ให้หลักฐานคนละมุม ผู้สอนเสนอ service account สำหรับงานตามรอบของทีมเพื่อไม่ให้ไปกินวงเงินบุคคล"
+      ],
+      "markdown": "# Grok Build for Admins\n\n**สาย:** Grok Build  \n**ขอบเขตที่อ่าน:** อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- ตั้งฐานฝั่งองค์กรที่การเก็บข้อมูลและตัวตนก่อน: Session notes ระบุว่า Enterprise เปิด Privacy Mode โดยค่าเริ่มต้น และแนะนำ SSO, การจัดการบัญชีด้วย SCIM และการจำกัด Team ID บนอุปกรณ์บริษัทผ่าน MDM\n- เมื่อค่า Team กับ Group ชนกัน บทเรียนระบุว่าใช้ค่าที่เปิดกว้างกว่า เช่น วงเงินสูงสุดและชุดโมเดลรวม ตั้ง Team ให้แคบแล้วเพิ่มเฉพาะกลุ่มที่ต้องใช้ รวมถึงคุม model variant ตาม effort, fast mode หรือ context\n- Hard limit หยุดการใช้ ส่วน soft limit แจ้งเตือน อย่าทดสอบแค่หน้าตั้งค่า ให้ทดสอบผลจริงด้วยบัญชีสมาชิก\n- แยกสิ่งที่ต้องขออนุมัติ (run mode), สิ่งที่รันได้จริง (sandbox), เครื่องมือภายนอก (MCP) และเงื่อนไขที่ hooks บังคับได้; Cloud Agents มีนโยบาย repo, retention และ network egress ของตัวเอง\n- Audit log ใช้ดูเหตุการณ์แอดมินและความปลอดภัย ส่วน hooks, OpenTelemetry และ admin API ให้หลักฐานคนละมุม ผู้สอนเสนอ service account สำหรับงานตามรอบของทีมเพื่อไม่ให้ไปกินวงเงินบุคคล\n\n\n\n## Sources\n\n- [Session notes ผู้สอน](https://learn.grok.com/learn/course/grok-build-for-admins/watch-the-recorded-webinar/session-notes?page=1)\n- [หน้าคอร์ส](https://learn.grok.com/courses/grok-build-for-admins)\n- [หลักฐานประกอบ 1](https://docs.grok.com/build/agents-window/enterprise/organization-groups)\n- [หลักฐานประกอบ 2](https://docs.grok.com/build/agents-window/enterprise/compliance-and-monitoring)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-build-for-admins.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-build-for-admins.md",
+      "sources": [
+        {
+          "label": "Session notes ผู้สอน",
+          "url": "https://learn.grok.com/learn/course/grok-build-for-admins/watch-the-recorded-webinar/session-notes?page=1"
+        },
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-build-for-admins"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://docs.grok.com/build/agents-window/enterprise/organization-groups"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://docs.grok.com/build/agents-window/enterprise/compliance-and-monitoring"
+        }
+      ]
+    },
+    {
+      "id": "model-selection-and-token-efficiency",
+      "title": "Model Selection and Token Efficiency",
+      "track": "Grok Build",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "key_points": [
+        "แยก fresh input, cached input และ output รวม reasoning ตาม telemetry ของแต่ละ provider; ผลเครื่องมือเพิ่มบริบทแม้ไม่มีราคาต่อ action แยก",
+        "เริ่มจากโจทย์เจาะจง มีไฟล์ หลักฐาน และ acceptance test แล้วเพิ่ม model/effort เมื่อยกระดับคุณภาพได้จริง",
+        "วัดทั้งความเร็ว ต้นทุน และงานแก้ซ้ำ; ตัวเลขจากเดโมไม่ใช่อัตราเทียบ quota ของผู้ให้บริการอื่น"
+      ],
+      "markdown": "# Model Selection and Token Efficiency\n\n**สาย:** Grok Build  \n**ขอบเขตที่อ่าน:** อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- แยก fresh input, cached input และ output รวม reasoning ตาม telemetry ของแต่ละ provider; ผลเครื่องมือเพิ่มบริบทแม้ไม่มีราคาต่อ action แยก\n- เริ่มจากโจทย์เจาะจง มีไฟล์ หลักฐาน และ acceptance test แล้วเพิ่ม model/effort เมื่อยกระดับคุณภาพได้จริง\n- วัดทั้งความเร็ว ต้นทุน และงานแก้ซ้ำ; ตัวเลขจากเดโมไม่ใช่อัตราเทียบ quota ของผู้ให้บริการอื่น\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/model-selection-token-efficiency)\n- [หลักฐานประกอบ 1 · Session notes](https://learn.grok.com/learn/course/model-selection-token-efficiency/watch-the-recorded-webinar/session-notes?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/model-selection-and-token-efficiency.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/model-selection-and-token-efficiency.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/model-selection-token-efficiency"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/model-selection-token-efficiency/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    },
+    {
+      "id": "rules-skills-and-mcps",
+      "title": "Rules, Skills, and MCPs",
+      "track": "Grok Build",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "key_points": [
+        "ตั้ง rule สั้น ๆ สำหรับข้อบังคับที่ต้องใช้เป็นประจำ ส่วน skill เก็บขั้นตอนและตัวอย่างที่เรียกตามงาน",
+        "ใช้ hook สำหรับการตรวจตาม lifecycle และ MCP สำหรับเข้าถึงข้อมูล/เครื่องมือภายนอก ไม่ใช่การอนุญาตให้ใช้ทุกคำสั่ง",
+        "ทดสอบ trigger และ non-trigger; เอกสาร UI ไม่รับรองว่า headless runner โหลดกลไกเดียวกัน"
+      ],
+      "markdown": "# Rules, Skills, and MCPs\n\n**สาย:** Grok Build  \n**ขอบเขตที่อ่าน:** อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- ตั้ง rule สั้น ๆ สำหรับข้อบังคับที่ต้องใช้เป็นประจำ ส่วน skill เก็บขั้นตอนและตัวอย่างที่เรียกตามงาน\n- ใช้ hook สำหรับการตรวจตาม lifecycle และ MCP สำหรับเข้าถึงข้อมูล/เครื่องมือภายนอก ไม่ใช่การอนุญาตให้ใช้ทุกคำสั่ง\n- ทดสอบ trigger และ non-trigger; เอกสาร UI ไม่รับรองว่า headless runner โหลดกลไกเดียวกัน\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/rules-skills-and-mcps)\n- [หลักฐานประกอบ 1 · Session notes](https://learn.grok.com/learn/course/rules-skills-and-mcps/watch-the-recorded-webinar/session-notes?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/rules-skills-and-mcps.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/rules-skills-and-mcps.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/rules-skills-and-mcps"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/rules-skills-and-mcps/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    },
+    {
+      "id": "getting-started-with-grok-bot-in-5-steps",
+      "title": "Getting Started With Grok Bot in 5 Steps",
+      "track": "Grok Bot",
+      "reading_scope": "บทความสาธารณะ: ทั้งห้าขั้น",
+      "key_points": [
+        "ตั้ง Bot หลักและให้งานแรกที่ตรวจง่าย แล้วค่อยเชื่อมแอปที่ต้องใช้เพื่อทำ brief",
+        "สอนรูปแบบการเขียน ขั้นตอนที่ทำซ้ำ และสิ่งที่ต้องขออนุมัติ ก่อนเปลี่ยนงานที่ทำได้แล้วเป็น routine ตามเวลาหรือเหตุการณ์",
+        "เพิ่ม Bot ตัวที่สองเฉพาะงานที่คนละความชำนาญ และระบุสิ่งที่ต้องส่งต่อ"
+      ],
+      "markdown": "# Getting Started With Grok Bot in 5 Steps\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** บทความสาธารณะ: ทั้งห้าขั้น\n\n## สาระสำคัญ\n\n- ตั้ง Bot หลักและให้งานแรกที่ตรวจง่าย แล้วค่อยเชื่อมแอปที่ต้องใช้เพื่อทำ brief\n- สอนรูปแบบการเขียน ขั้นตอนที่ทำซ้ำ และสิ่งที่ต้องขออนุมัติ ก่อนเปลี่ยนงานที่ทำได้แล้วเป็น routine ตามเวลาหรือเหตุการณ์\n- เพิ่ม Bot ตัวที่สองเฉพาะงานที่คนละความชำนาญ และระบุสิ่งที่ต้องส่งต่อ\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/getting-started-with-grok-bot-in-5-steps)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/article/getting-started-with-grok-bot-in-5-steps)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/getting-started-with-grok-bot-in-5-steps.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/getting-started-with-grok-bot-in-5-steps.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/getting-started-with-grok-bot-in-5-steps"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/article/getting-started-with-grok-bot-in-5-steps"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-best-practices",
+      "title": "Grok Bot Best Practices",
+      "track": "Grok Bot",
+      "reading_scope": "บทความสาธารณะ",
+      "key_points": [
+        "เริ่มด้วย roster เล็กที่ไม่มีบทบาททับกัน งานชัดส่งตรงไม่ต้องผ่าน coordinator",
+        "brief ระบุผลลัพธ์ แหล่งข้อมูล ข้อจำกัด และสิ่งส่งมอบ เก็บวิธีทำเป็น skill หลังลองกับงานจริงและตรวจซ้ำแล้ว",
+        "routine ที่ดีเงียบเมื่อไม่มีเรื่องใหม่ แต่รายงานเมื่อแหล่งเข้าไม่ได้ แยกงานร่างจากการส่งจริง"
+      ],
+      "markdown": "# Grok Bot Best Practices\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** บทความสาธารณะ\n\n## สาระสำคัญ\n\n- เริ่มด้วย roster เล็กที่ไม่มีบทบาททับกัน งานชัดส่งตรงไม่ต้องผ่าน coordinator\n- brief ระบุผลลัพธ์ แหล่งข้อมูล ข้อจำกัด และสิ่งส่งมอบ เก็บวิธีทำเป็น skill หลังลองกับงานจริงและตรวจซ้ำแล้ว\n- routine ที่ดีเงียบเมื่อไม่มีเรื่องใหม่ แต่รายงานเมื่อแหล่งเข้าไม่ได้ แยกงานร่างจากการส่งจริง\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/grok-bot-best-practices)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/article/grok-bot-best-practices)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-best-practices.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-best-practices.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-best-practices"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/article/grok-bot-best-practices"
+        }
+      ]
+    },
+    {
+      "id": "introduction-to-grok-bot",
+      "title": "Introduction to Grok Bot",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน 16 บทเนื้อหาที่แสดงในระบบ; ไม่ทำ quiz หรือรับ badge",
+      "key_points": [
+        "ใช้ Bot ประจำสำหรับงานที่ซ้ำและสรุปหน้าที่ แหล่งข้อมูล และข้อห้าม อธิบายผลลัพธ์และจุดที่ต้องรอคนตรวจ",
+        "แยก connector ออกจาก browser fallback; การแยกหน้าต่างแชตไม่ได้แปลว่า Bot ส่วนตัวใช้เครื่องหรือ session คนละชุด",
+        "skill คือลำดับวิธีทำ routine คือเวลา/เหตุการณ์ที่เริ่มงาน ทดสอบโจทย์คงที่ 2–3 กรณี รวมกรณีผิดพลาด ก่อนตั้งให้รันเอง"
+      ],
+      "markdown": "# Introduction to Grok Bot\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** อ่าน 16 บทเนื้อหาที่แสดงในระบบ; ไม่ทำ quiz หรือรับ badge\n\n## สาระสำคัญ\n\n- ใช้ Bot ประจำสำหรับงานที่ซ้ำและสรุปหน้าที่ แหล่งข้อมูล และข้อห้าม อธิบายผลลัพธ์และจุดที่ต้องรอคนตรวจ\n- แยก connector ออกจาก browser fallback; การแยกหน้าต่างแชตไม่ได้แปลว่า Bot ส่วนตัวใช้เครื่องหรือ session คนละชุด\n- skill คือลำดับวิธีทำ routine คือเวลา/เหตุการณ์ที่เริ่มงาน ทดสอบโจทย์คงที่ 2–3 กรณี รวมกรณีผิดพลาด ก่อนตั้งให้รันเอง\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/introduction-to-grok-bot)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/finish-one-real-task-end-to-end?page=1)\n- [หลักฐานประกอบ 2](https://learn.grok.com/learn/course/introduction-to-grok-bot/stay-safe-and-share-what-works/test-a-workflow-before-you-trust-it?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/introduction-to-grok-bot.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/introduction-to-grok-bot.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/introduction-to-grok-bot"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/finish-one-real-task-end-to-end?page=1"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://learn.grok.com/learn/course/introduction-to-grok-bot/stay-safe-and-share-what-works/test-a-workflow-before-you-trust-it?page=1"
+        }
+      ]
+    },
+    {
+      "id": "meet-grok-bot",
+      "title": "Meet Grok Bot: Your Team of AI Agents",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "key_points": [
+        "ใช้ Chief of Staff เมื่อโจทย์มีหลายแหล่งหรือจำเป็นต้องรวมงาน ไม่ต้องส่งทุกคำขอผ่านหัวหน้า งานแยกชัดเรียก specialist ตรงได้",
+        "Teach a Task เก็บขั้นตอน UI ให้ร่างเป็น skill แล้วตรวจซ้ำก่อนแชร์",
+        "ให้ Bot ประสานงาน ส่วน diff, PR และเกณฑ์รับงานยังต้องตรวจในเครื่องมือที่เป็นแหล่งข้อมูลจริง"
+      ],
+      "markdown": "# Meet Grok Bot: Your Team of AI Agents\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- ใช้ Chief of Staff เมื่อโจทย์มีหลายแหล่งหรือจำเป็นต้องรวมงาน ไม่ต้องส่งทุกคำขอผ่านหัวหน้า งานแยกชัดเรียก specialist ตรงได้\n- Teach a Task เก็บขั้นตอน UI ให้ร่างเป็น skill แล้วตรวจซ้ำก่อนแชร์\n- ให้ Bot ประสานงาน ส่วน diff, PR และเกณฑ์รับงานยังต้องตรวจในเครื่องมือที่เป็นแหล่งข้อมูลจริง\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/meet-grok-bot-your-team-of-ai-agents)\n- [หลักฐานประกอบ 1 · Session notes](https://learn.grok.com/learn/course/meet-grok-bot-your-team-of-ai-agents/watch-the-recorded-webinar/session-notes?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/meet-grok-bot.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/meet-grok-bot.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/meet-grok-bot-your-team-of-ai-agents"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/meet-grok-bot-your-team-of-ai-agents/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-for-admins",
+      "title": "Grok Bot for Admins",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอนและเอกสารควบคุมเครือข่าย; ไม่ได้ดูวิดีโอเต็ม",
+      "key_points": [
+        "จำกัด MCP tool และการรันก่อนพึ่ง Auto-review ตั้งนโยบายข้อมูลและแยก audit log จากการเก็บ trace ของกิจกรรม",
+        "เอกสารปัจจุบันระบุให้เปิดตัวเลือกใช้ network policy กับ MCP แยก การควบคุมเว็บอย่างเดียวไม่พอ",
+        "ตรวจบัญชีที่ Team Bot ใช้และขอบเขต memory ของ private chat เทียบ shared channel และวัด usage ตาม tier การอนุมัติ"
+      ],
+      "markdown": "# Grok Bot for Admins\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** อ่าน Session notes ผู้สอนและเอกสารควบคุมเครือข่าย; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- จำกัด MCP tool และการรันก่อนพึ่ง Auto-review ตั้งนโยบายข้อมูลและแยก audit log จากการเก็บ trace ของกิจกรรม\n- เอกสารปัจจุบันระบุให้เปิดตัวเลือกใช้ network policy กับ MCP แยก การควบคุมเว็บอย่างเดียวไม่พอ\n- ตรวจบัญชีที่ Team Bot ใช้และขอบเขต memory ของ private chat เทียบ shared channel และวัด usage ตาม tier การอนุมัติ\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/grok-bot-for-admins)\n- [หลักฐานประกอบ 1 · Session notes](https://learn.grok.com/learn/course/grok-bot-for-admins/watch-the-recorded-webinar/session-notes?page=1)\n- [หลักฐานประกอบ 2](https://docs.grok.com/grok-bot/security/network-and-connectivity)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-admins.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-admins.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-for-admins"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-admins/watch-the-recorded-webinar/session-notes?page=1"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://docs.grok.com/grok-bot/security/network-and-connectivity"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-for-enterprise-teams",
+      "title": "Grok Bot for Enterprise Teams",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม",
+      "key_points": [
+        "เริ่มจากบทบาทที่ทำซ้ำได้ เช่น ผู้ช่วยอีเมล/ปฏิทิน แล้วค่อยแยกงาน release, QA หรือ support; ในเดโม bot ผู้ประสานรวมผลจากบอทเฉพาะทางเป็น digest และแจ้งแยกเมื่อเร่งด่วน",
+        "ผู้สอนอธิบายว่า bot แต่ละตัวมี desktop แยกบน VM ของผู้ใช้คนเดียวกันและใช้ไฟล์/เซสชันร่วมกันได้ จึงไม่ควรถือว่าคนละ desktop คือแยกสิทธิ์ข้อมูล",
+        "Teach a task เริ่มจากอัดตัวอย่างการทำงาน เช่น ตรวจค่าโดยสาร แล้วบันทึกเป็นงานตามรอบ สำหรับงานอีเมล บอทสามารถเก็บบริบทจากเครื่องมือและทำร่างที่คนแก้ได้ แทนการส่งรายการเรื่องที่ยังไม่ได้อ่าน",
+        "เดโมต่อ Grok Voice → ticket → support bot → Grok Build Cloud Agent โดยมีผลเป็น PR พร้อมเทสต์และภาพประกอบ เป็นตัวอย่างรอยต่อและหลักฐานจากบทเรียน ยังไม่ใช่ผลที่ทดสอบซ้ำในงานจริง",
+        "ใช้ช่องทางลงชื่อเข้าใช้หรือที่เก็บรหัสผ่านของบริการ ไม่ใส่รหัสผ่านในแชท"
+      ],
+      "markdown": "# Grok Bot for Enterprise Teams\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- เริ่มจากบทบาทที่ทำซ้ำได้ เช่น ผู้ช่วยอีเมล/ปฏิทิน แล้วค่อยแยกงาน release, QA หรือ support; ในเดโม bot ผู้ประสานรวมผลจากบอทเฉพาะทางเป็น digest และแจ้งแยกเมื่อเร่งด่วน\n- ผู้สอนอธิบายว่า bot แต่ละตัวมี desktop แยกบน VM ของผู้ใช้คนเดียวกันและใช้ไฟล์/เซสชันร่วมกันได้ จึงไม่ควรถือว่าคนละ desktop คือแยกสิทธิ์ข้อมูล\n- Teach a task เริ่มจากอัดตัวอย่างการทำงาน เช่น ตรวจค่าโดยสาร แล้วบันทึกเป็นงานตามรอบ สำหรับงานอีเมล บอทสามารถเก็บบริบทจากเครื่องมือและทำร่างที่คนแก้ได้ แทนการส่งรายการเรื่องที่ยังไม่ได้อ่าน\n- เดโมต่อ Grok Voice → ticket → support bot → Grok Build Cloud Agent โดยมีผลเป็น PR พร้อมเทสต์และภาพประกอบ เป็นตัวอย่างรอยต่อและหลักฐานจากบทเรียน ยังไม่ใช่ผลที่ทดสอบซ้ำในงานจริง\n- ใช้ช่องทางลงชื่อเข้าใช้หรือที่เก็บรหัสผ่านของบริการ ไม่ใส่รหัสผ่านในแชท\n\n\n\n## Sources\n\n- [Session notes ผู้สอน](https://learn.grok.com/learn/course/grok-bot-for-enterprise-teams/watch-the-recorded-webinar/session-notes?page=1)\n- [หน้าคอร์ส](https://learn.grok.com/courses/grok-bot-for-enterprise-teams)\n- [หลักฐานประกอบ 1](https://www.youtube.com/watch?v=jcKcAfJtTlk)\n- [หลักฐานประกอบ 2](https://docs.grok.com/grok-bot/team-bots)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-enterprise-teams.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-enterprise-teams.md",
+      "sources": [
+        {
+          "label": "Session notes ผู้สอน",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-enterprise-teams/watch-the-recorded-webinar/session-notes?page=1"
+        },
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-for-enterprise-teams"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://www.youtube.com/watch?v=jcKcAfJtTlk"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://docs.grok.com/grok-bot/team-bots"
+        }
+      ]
+    },
+    {
+      "id": "ship-code-at-scale",
+      "title": "Ship Code at Scale with Grok Bot and Cursor",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "key_points": [
+        "แยก intake และ dedupe จาก agent ที่ทำ reproduction ใน repo จริง แล้วให้คนตรวจภาพ/ผลก่อน merge",
+        "เริ่มสำรวจด้วย Bot ส่วนตัว แชร์เป็น Team Bot เมื่องานพิสูจน์ได้ แล้วค่อยเขียน workflow ปริมาณสูงที่มีกฎชัดเป็นโค้ดและ eval",
+        "เดโมปรับ reproduction ให้ใช้ environment เตรียมไว้แทน public playground; ตัวเลขความเร็วของเดโมไม่ใช่ SLA"
+      ],
+      "markdown": "# Ship Code at Scale with Grok Bot and Cursor\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- แยก intake และ dedupe จาก agent ที่ทำ reproduction ใน repo จริง แล้วให้คนตรวจภาพ/ผลก่อน merge\n- เริ่มสำรวจด้วย Bot ส่วนตัว แชร์เป็น Team Bot เมื่องานพิสูจน์ได้ แล้วค่อยเขียน workflow ปริมาณสูงที่มีกฎชัดเป็นโค้ดและ eval\n- เดโมปรับ reproduction ให้ใช้ environment เตรียมไว้แทน public playground; ตัวเลขความเร็วของเดโมไม่ใช่ SLA\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/ship-code-at-scale-with-grok-bot-and-cursor)\n- [หลักฐานประกอบ 1 · Session notes](https://learn.grok.com/learn/course/ship-code-at-scale-with-grok-bot-and-cursor/watch-the-recorded-webinar/session-notes?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/ship-code-at-scale.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/ship-code-at-scale.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/ship-code-at-scale-with-grok-bot-and-cursor"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/ship-code-at-scale-with-grok-bot-and-cursor/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-for-customer-support",
+      "title": "Grok Bot for Customer Support",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม",
+      "key_points": [
+        "เพิ่มสิทธิ์ทีละขั้น: อ่านตั๋วและสรุปปัญหา → ทิ้งร่างเป็น internal note ให้คนตรวจ → พิจารณาตอบจริงเมื่อผลประเมินและ trace รองรับ พร้อมแยก routine แจ้งเตือนตามเวลาหรือเหตุการณ์",
+        "ขั้นตอนในเดโมคืออ่านตั๋ว ค้นฐานความรู้ ตอบเมื่อหลักฐานพอหรือส่งต่อเมื่อไม่แน่ใจ แล้วบันทึกสิ่งที่ทำ แยกคู่มือที่ใช้ตอบภายในออกจากข้อมูลที่เผยกับลูกค้าได้",
+        "เดโมแสดงการคืนเงินตามนโยบายและการไม่เปิดเผยขั้นตอนภายใน สำหรับงานจริงให้คนอนุมัติธุรกรรม ตรวจสิทธิ์ผู้ขอ และตรวจหลักฐานก่อนเปลี่ยนยอดหรือส่งข้อความ",
+        "เมื่อขาดคำตอบให้เสนอร่างเพิ่มความรู้แก่เจ้าของ KB แทนการแก้เอง เริ่มจากบอทหนึ่งตัวกับงานเดียว ก่อนแยกเป็น reply, alert และ tune ตามปริมาณงานและสิทธิ์",
+        "ผู้สอนยกต้นทุนเดโมราว USD 1–2 ต่อตั๋วปานกลางถึงซับซ้อน และราว USD 0.20 ต่อตั๋วง่ายเมื่อประมวลเป็นชุด ตัวเลขนี้ไม่ใช่ราคาประกันหรือผลกับคิวของเรา"
+      ],
+      "markdown": "# Grok Bot for Customer Support\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- เพิ่มสิทธิ์ทีละขั้น: อ่านตั๋วและสรุปปัญหา → ทิ้งร่างเป็น internal note ให้คนตรวจ → พิจารณาตอบจริงเมื่อผลประเมินและ trace รองรับ พร้อมแยก routine แจ้งเตือนตามเวลาหรือเหตุการณ์\n- ขั้นตอนในเดโมคืออ่านตั๋ว ค้นฐานความรู้ ตอบเมื่อหลักฐานพอหรือส่งต่อเมื่อไม่แน่ใจ แล้วบันทึกสิ่งที่ทำ แยกคู่มือที่ใช้ตอบภายในออกจากข้อมูลที่เผยกับลูกค้าได้\n- เดโมแสดงการคืนเงินตามนโยบายและการไม่เปิดเผยขั้นตอนภายใน สำหรับงานจริงให้คนอนุมัติธุรกรรม ตรวจสิทธิ์ผู้ขอ และตรวจหลักฐานก่อนเปลี่ยนยอดหรือส่งข้อความ\n- เมื่อขาดคำตอบให้เสนอร่างเพิ่มความรู้แก่เจ้าของ KB แทนการแก้เอง เริ่มจากบอทหนึ่งตัวกับงานเดียว ก่อนแยกเป็น reply, alert และ tune ตามปริมาณงานและสิทธิ์\n- ผู้สอนยกต้นทุนเดโมราว USD 1–2 ต่อตั๋วปานกลางถึงซับซ้อน และราว USD 0.20 ต่อตั๋วง่ายเมื่อประมวลเป็นชุด ตัวเลขนี้ไม่ใช่ราคาประกันหรือผลกับคิวของเรา\n\n\n\n## Sources\n\n- [Session notes ผู้สอน](https://learn.grok.com/learn/course/grok-bot-for-customer-support/watch-the-recorded-webinar/session-notes?page=1)\n- [หน้าคอร์ส](https://learn.grok.com/courses/grok-bot-for-customer-support)\n- [หลักฐานประกอบ 1](https://grok.com/guides/bot/grok-bot-for-support)\n- [หลักฐานประกอบ 2](https://grok.com/news/grok-bot-customer-support)\n- [หลักฐานประกอบ 3](https://www.youtube.com/watch?v=BSB--jUnx9U)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-customer-support.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-customer-support.md",
+      "sources": [
+        {
+          "label": "Session notes ผู้สอน",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-customer-support/watch-the-recorded-webinar/session-notes?page=1"
+        },
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-for-customer-support"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://grok.com/guides/bot/grok-bot-for-support"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://grok.com/news/grok-bot-customer-support"
+        },
+        {
+          "label": "หลักฐานประกอบ 3",
+          "url": "https://www.youtube.com/watch?v=BSB--jUnx9U"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-for-financial-services",
+      "title": "Grok Bot for Financial Services",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "key_points": [
+        "ใช้แหล่งข้อมูลตามสิทธิ์ เช่น filings สาธารณะและข้อมูลพอร์ตที่ระบุวันที่ แยกงานตรวจ exposure จากการตรวจนโยบายการสื่อสาร",
+        "คงขอบเขตการเปิดเผยข้อมูลไว้ตอนส่งต่อ Bot และเก็บลิงก์ต้นทางแทนยัดยอดที่เปลี่ยนเร็วเข้า memory",
+        "ให้คนตรวจ memo และแจ้งเตือนเฉพาะการเปลี่ยนแปลงที่มีผล ไม่ส่งคำแนะนำหรือลงรายการอัตโนมัติ"
+      ],
+      "markdown": "# Grok Bot for Financial Services\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- ใช้แหล่งข้อมูลตามสิทธิ์ เช่น filings สาธารณะและข้อมูลพอร์ตที่ระบุวันที่ แยกงานตรวจ exposure จากการตรวจนโยบายการสื่อสาร\n- คงขอบเขตการเปิดเผยข้อมูลไว้ตอนส่งต่อ Bot และเก็บลิงก์ต้นทางแทนยัดยอดที่เปลี่ยนเร็วเข้า memory\n- ให้คนตรวจ memo และแจ้งเตือนเฉพาะการเปลี่ยนแปลงที่มีผล ไม่ส่งคำแนะนำหรือลงรายการอัตโนมัติ\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/grok-bot-for-financial-services)\n- [หลักฐานประกอบ 1 · Session notes](https://learn.grok.com/learn/course/grok-bot-for-financial-services/watch-the-recorded-webinar/session-notes?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-financial-services.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-financial-services.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-for-financial-services"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-financial-services/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-for-gtm",
+      "title": "Grok Bot for GTM",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม",
+      "key_points": [
+        "ใช้ผู้ช่วยหลักรับคำขอกว้างและส่งต่อ ส่วนบอทเฉพาะทางเก็บบริบทของงานเดิม เช่น ระบบดีไซน์ของทีมสำหรับสไลด์ หรือเอกสารผลิตภัณฑ์สำหรับตอบคำถามเทคนิค",
+        "เริ่มจาก prompt หนึ่งงาน เก็บเป็น skill เมื่อทำซ้ำได้ แล้วค่อยตั้ง routine ตามจังหวะที่คนอ่านจริง ตัวอย่างในบทเรียนลดการสแกน inbox เหลือวันละสองครั้งเพื่อลดเสียงรบกวนและการใช้โควตา",
+        "สอนจากงานตัวอย่างแล้วตรวจคุณภาพอีกครั้ง เช่น งาน prospecting ควรระบุสิ่งที่พบจริงจากแหล่งข้อมูล ไม่ใช่แปะลิงก์ บางชุดงานแยกทำพร้อมกันได้ถ้าแต่ละส่วนไม่พึ่งกันและมีคนตรวจผลรวม",
+        "เดโมใช้ bot เตรียมการโทร หา lead ทำสไลด์และเสนอ next steps แต่ผู้สอนเก็บอีเมลไว้ใน Drafts และตรวจข้อเสนอแก้ Salesforce ก่อนเขียน CRM"
+      ],
+      "markdown": "# Grok Bot for GTM\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- ใช้ผู้ช่วยหลักรับคำขอกว้างและส่งต่อ ส่วนบอทเฉพาะทางเก็บบริบทของงานเดิม เช่น ระบบดีไซน์ของทีมสำหรับสไลด์ หรือเอกสารผลิตภัณฑ์สำหรับตอบคำถามเทคนิค\n- เริ่มจาก prompt หนึ่งงาน เก็บเป็น skill เมื่อทำซ้ำได้ แล้วค่อยตั้ง routine ตามจังหวะที่คนอ่านจริง ตัวอย่างในบทเรียนลดการสแกน inbox เหลือวันละสองครั้งเพื่อลดเสียงรบกวนและการใช้โควตา\n- สอนจากงานตัวอย่างแล้วตรวจคุณภาพอีกครั้ง เช่น งาน prospecting ควรระบุสิ่งที่พบจริงจากแหล่งข้อมูล ไม่ใช่แปะลิงก์ บางชุดงานแยกทำพร้อมกันได้ถ้าแต่ละส่วนไม่พึ่งกันและมีคนตรวจผลรวม\n- เดโมใช้ bot เตรียมการโทร หา lead ทำสไลด์และเสนอ next steps แต่ผู้สอนเก็บอีเมลไว้ใน Drafts และตรวจข้อเสนอแก้ Salesforce ก่อนเขียน CRM\n\n\n\n## Sources\n\n- [Session notes ผู้สอน](https://learn.grok.com/learn/course/grok-bot-for-gtm-from-prospecting-to-customer-calls/watch-the-recorded-webinar/session-notes?page=1)\n- [หน้าคอร์ส](https://learn.grok.com/courses/grok-bot-for-gtm-from-prospecting-to-customer-calls)\n- [หลักฐานประกอบ 1](https://grok.com/guides/bot/grok-bot-for-gtm)\n- [หลักฐานประกอบ 2](https://www.youtube.com/watch?v=JZQsf5AXEig)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-gtm.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-gtm.md",
+      "sources": [
+        {
+          "label": "Session notes ผู้สอน",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-gtm-from-prospecting-to-customer-calls/watch-the-recorded-webinar/session-notes?page=1"
+        },
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-for-gtm-from-prospecting-to-customer-calls"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://grok.com/guides/bot/grok-bot-for-gtm"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://www.youtube.com/watch?v=JZQsf5AXEig"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-for-marketing",
+      "title": "Grok Bot for Marketing",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน 15 หน้าบทเรียนรวมคำแนะนำแบบฝึก 4 หน้า; ไม่ทำแบบฝึกหรือ quiz",
+      "key_points": [
+        "ส่ง screenshot และหลักฐานจาก researcher ให้ product marketer ทำ brief ร่วมและแยกข้ออ้างที่ยังยืนยันไม่ได้ก่อนอนุมัติ",
+        "หลัง brief ผ่าน ทำ landing preview กับชุดโฆษณาที่ยัง pause แบบขนาน ตั้งสมมติฐานต่อ variant และรายงาน spend, CTR, conversion โดยไม่ปรับงบจริง",
+        "ลองเดินงานควบคุมเองก่อนเพิ่ม Campaign PM คนเดียว จำกัด connector และให้คนอนุมัติการใช้เงินหรือเผยแพร่"
+      ],
+      "markdown": "# Grok Bot for Marketing\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** อ่าน 15 หน้าบทเรียนรวมคำแนะนำแบบฝึก 4 หน้า; ไม่ทำแบบฝึกหรือ quiz\n\n## สาระสำคัญ\n\n- ส่ง screenshot และหลักฐานจาก researcher ให้ product marketer ทำ brief ร่วมและแยกข้ออ้างที่ยังยืนยันไม่ได้ก่อนอนุมัติ\n- หลัง brief ผ่าน ทำ landing preview กับชุดโฆษณาที่ยัง pause แบบขนาน ตั้งสมมติฐานต่อ variant และรายงาน spend, CTR, conversion โดยไม่ปรับงบจริง\n- ลองเดินงานควบคุมเองก่อนเพิ่ม Campaign PM คนเดียว จำกัด connector และให้คนอนุมัติการใช้เงินหรือเผยแพร่\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/grok-bot-for-marketing)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/turn-doc-comments-into-a-revised-brief?page=1)\n- [หลักฐานประกอบ 2](https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/build-the-page-and-paused-ad-shell?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-marketing.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-marketing.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-for-marketing"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/turn-doc-comments-into-a-revised-brief?page=1"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/build-the-page-and-paused-ad-shell?page=1"
+        }
+      ]
+    },
+    {
+      "id": "spacexsi-for-higher-education",
+      "title": "SpaceXSI for Higher Education",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "key_points": [
+        "แยกเจ้าของงาน Admissions, Financial Aid และ Alumni Giving ตามข้อมูลที่แต่ละบทบาทใช้",
+        "ทำ audit เว็บไซต์จากภาพควบคู่กับ DOM/CSS เพื่อหา alt text, contrast หรือช่องฟอร์มไม่มี label ใช้ Voice หรือ webhook สร้างคำขอรูปแบบเดียวกัน",
+        "แยกการเก็บหลักฐานออกจากการรับรอง compliance และให้คนอนุมัติคำตอบที่เกี่ยวกับทุนการศึกษา"
+      ],
+      "markdown": "# SpaceXSI for Higher Education\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- แยกเจ้าของงาน Admissions, Financial Aid และ Alumni Giving ตามข้อมูลที่แต่ละบทบาทใช้\n- ทำ audit เว็บไซต์จากภาพควบคู่กับ DOM/CSS เพื่อหา alt text, contrast หรือช่องฟอร์มไม่มี label ใช้ Voice หรือ webhook สร้างคำขอรูปแบบเดียวกัน\n- แยกการเก็บหลักฐานออกจากการรับรอง compliance และให้คนอนุมัติคำตอบที่เกี่ยวกับทุนการศึกษา\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/spacexsi-for-higher-education)\n- [หลักฐานประกอบ 1 · Session notes](https://learn.grok.com/learn/course/spacexsi-for-higher-education/watch-the-recorded-webinar/session-notes?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/spacexsi-for-higher-education.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/spacexsi-for-higher-education.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/spacexsi-for-higher-education"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/spacexsi-for-higher-education/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coding Agents · Grok University Notes</title>
+  <meta name="description" content="โน้ตสรุป Grok University สำหรับคนอ่าน และสำหรับ UI ที่ดึงข้อมูลไปแสดงเอง">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="alternate" type="application/json" href="../data/catalog.json" title="Catalog JSON">
+  <link rel="alternate" type="text/plain" href="../llms.txt" title="llms.txt">
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Grok University Notes</a>
+      <nav class="nav" aria-label="หลัก"><a href="../index.html">หน้าแรก</a><a href="../overview.html">สรุปที่ใช้กับงานจริง</a><a href="../catalog.html">สารบัญ</a><a href="../connect.html">ต่อ UI ของคุณเอง</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>Coding Agents</h1>
+<p><strong>สาย:</strong> Grok Build</p>
+<p><strong>ขอบเขตที่อ่าน:</strong> อ่านครบ 7 บทในแท็บ Read it!; ไม่ได้ดูวิดีโอเต็ม</p>
+<h2>สาระสำคัญ</h2>
+<ul><li>เริ่มด้วยแผนที่ codebase จากไฟล์จริง ก่อนแบ่งงานเป็นช่วงที่ตรวจรับได้</li><li>ให้ agent เสนอและพิสูจน์สมมติฐานเมื่อแก้บั๊ก ดู diff ทั้งชุดก่อนขอ peer review</li><li>CI ผ่านไม่รับรองว่าจับ edge case ได้หรือไม่เกิดการทำ logic ซ้ำ ใช้มาตรฐานเดียวกับโค้ดของคน</li><li>เมื่อรู้ชื่อ symbol ให้ค้นตรงเพื่อยืนยัน แล้วใช้ semantic search เพื่อทำแผนที่ส่วนที่ยังไม่รู้; หั่นแผนเป็น milestone ที่มีคำสั่งตรวจ และเริ่ม debug จากกรณีเล็กสุดที่ทำซ้ำอาการได้</li></ul>
+<h2>Sources</h2>
+<ul><li><a href="https://learn.grok.com/courses/coding-agents">หน้าคอร์ส</a></li><li><a href="https://learn.grok.com/learn/course/coding-agents/coding-agents/reviewing-and-testing-code?page=1">หลักฐานประกอบ 1</a></li></ul>
+<hr>
+<p>กลับไปที่ <a href="../catalog.html">สารบัญ</a> · <a href="../index.html">หน้าแรก</a></p><p class="muted">ไฟล์สำหรับเครื่องอ่าน: <a href="coding-agents.md">Markdown</a> · <a href="../data/notes.json">notes.json</a></p><nav class="pager" aria-label="โน้ตก่อนหน้าและถัดไป"><a href="ai-foundations.html">ก่อนหน้า: AI Foundations</a><a href="directing-agents.html">ถัดไป: Directing Agents</a></nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap muted">
+      โน้ตส่วนตัวเพื่อการแบ่งปัน ไม่ใช่คอร์สทางการ · อ่านต้นทางที่ <a href="https://learn.grok.com/catalog">learn.grok.com/catalog</a>
+    </div>
+  </footer>
+</body>
+</html>

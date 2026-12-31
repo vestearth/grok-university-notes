@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Foundations · Grok University Notes</title>
+  <meta name="description" content="โน้ตสรุป Grok University สำหรับคนอ่าน และสำหรับ UI ที่ดึงข้อมูลไปแสดงเอง">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="alternate" type="application/json" href="../data/catalog.json" title="Catalog JSON">
+  <link rel="alternate" type="text/plain" href="../llms.txt" title="llms.txt">
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Grok University Notes</a>
+      <nav class="nav" aria-label="หลัก"><a href="../index.html">หน้าแรก</a><a href="../overview.html">สรุปที่ใช้กับงานจริง</a><a href="../catalog.html">สารบัญ</a><a href="../connect.html">ต่อ UI ของคุณเอง</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>AI Foundations</h1>
+<p><strong>สาย:</strong> AI Fluency</p>
+<p><strong>ขอบเขตที่อ่าน:</strong> อ่านครบ 6 บทในแท็บ Read it รวม Spotting hallucinations; ไม่ทำ quiz</p>
+<h2>สาระสำคัญ</h2>
+<ul><li>โมเดลให้ผลต่างกันได้แม้โจทย์เหมือนเดิม และความมั่นใจของคำตอบไม่ใช่หลักฐาน ในบท Spotting hallucinations ตัวอย่างคือ method ที่ชื่อดูเข้ากับไลบรารีแต่ไม่มีจริง, import ผิดแพ็กเกจ และ config ที่ไม่มีผล ให้เทียบกับ docs ของเวอร์ชันจริง แล้วส่งผลรันหรือ error กลับเป็นหลักฐาน แยกงานนับหรืองานคำนวณแบบเป๊ะให้โปรแกรมทำ</li><li>บริบทคือสิ่งที่โมเดลเห็นในรอบนั้น รวมไฟล์ ผลเครื่องมือ และประวัติตามที่แอปส่งเข้าไป ควรแยก input, cached input และ output ในการวัด</li><li>โมเดลเสนอคำขอใช้เครื่องมือ แต่แอปเป็นผู้ตรวจและรัน; agent ทำวงจรเลือกเครื่องมือ อ่านผล และหยุดตามเกณฑ์</li></ul>
+<h2>Sources</h2>
+<ul><li><a href="https://learn.grok.com/courses/ai-foundations">หน้าคอร์ส</a></li><li><a href="https://learn.grok.com/learn/course/ai-foundations/topics/intro-to-ai-models?page=1">หลักฐานประกอบ 1</a></li><li><a href="https://docs.grok.com/build/agents-window/learn">หลักฐานประกอบ 2</a></li><li><a href="https://learn.grok.com/learn/course/ai-foundations/topics/spotting-hallucinations?page=1">บท Spotting hallucinations</a></li></ul>
+<hr>
+<p>กลับไปที่ <a href="../catalog.html">สารบัญ</a> · <a href="../index.html">หน้าแรก</a></p><p class="muted">ไฟล์สำหรับเครื่องอ่าน: <a href="ai-foundations.md">Markdown</a> · <a href="../data/notes.json">notes.json</a></p><nav class="pager" aria-label="โน้ตก่อนหน้าและถัดไป"><a href="ai-durable-skills-framework.html">ก่อนหน้า: AI Durable Skills Framework</a><a href="coding-agents.html">ถัดไป: Coding Agents</a></nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap muted">
+      โน้ตส่วนตัวเพื่อการแบ่งปัน ไม่ใช่คอร์สทางการ · อ่านต้นทางที่ <a href="https://learn.grok.com/catalog">learn.grok.com/catalog</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,515 @@
+{
+  "title": "Grok University Notes",
+  "unofficial": true,
+  "snapshot_date": "2026-12-13",
+  "language": "th",
+  "source_catalog": "https://learn.grok.com/catalog",
+  "human": {
+    "home": "https://vestearth.github.io/grok-university-notes/",
+    "overview": "https://vestearth.github.io/grok-university-notes/overview.html",
+    "catalog": "https://vestearth.github.io/grok-university-notes/catalog.html"
+  },
+  "machine": {
+    "catalog_json": "https://vestearth.github.io/grok-university-notes/data/catalog.json",
+    "notes_json": "https://vestearth.github.io/grok-university-notes/data/notes.json",
+    "llms_txt": "https://vestearth.github.io/grok-university-notes/llms.txt",
+    "markdown_example": "https://vestearth.github.io/grok-university-notes/notes/ai-foundations.md"
+  },
+  "tracks": [
+    {
+      "name": "AI Fluency",
+      "ids": [
+        "ai-adoption-maturity-model",
+        "ai-durable-skills-framework",
+        "ai-foundations"
+      ]
+    },
+    {
+      "name": "Grok Build",
+      "ids": [
+        "coding-agents",
+        "directing-agents",
+        "getting-started-with-grok-build",
+        "cloud-agents-and-automations",
+        "grok-build-for-admins",
+        "model-selection-and-token-efficiency",
+        "rules-skills-and-mcps"
+      ]
+    },
+    {
+      "name": "Grok Bot",
+      "ids": [
+        "getting-started-with-grok-bot-in-5-steps",
+        "grok-bot-best-practices",
+        "introduction-to-grok-bot",
+        "meet-grok-bot",
+        "grok-bot-for-admins",
+        "grok-bot-for-enterprise-teams",
+        "ship-code-at-scale",
+        "grok-bot-for-customer-support",
+        "grok-bot-for-financial-services",
+        "grok-bot-for-gtm",
+        "grok-bot-for-marketing",
+        "spacexsi-for-higher-education"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ai-adoption-maturity-model",
+      "title": "AI Adoption Maturity Model",
+      "track": "AI Fluency",
+      "reading_scope": "บทความสาธารณะ",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/ai-adoption-maturity-model.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/ai-adoption-maturity-model.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/ai-adoption-maturity-model"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/article/ai-adoption-maturity-model"
+        }
+      ]
+    },
+    {
+      "id": "ai-durable-skills-framework",
+      "title": "AI Durable Skills Framework",
+      "track": "AI Fluency",
+      "reading_scope": "บทความสาธารณะ: โครงสร้างและตัวอย่าง",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/ai-durable-skills-framework.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/ai-durable-skills-framework.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/ai-durable-skills-framework"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/article/ai-durable-skills-framework"
+        }
+      ]
+    },
+    {
+      "id": "ai-foundations",
+      "title": "AI Foundations",
+      "track": "AI Fluency",
+      "reading_scope": "อ่านครบ 6 บทในแท็บ Read it รวม Spotting hallucinations; ไม่ทำ quiz",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/ai-foundations.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/ai-foundations.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/ai-foundations"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/course/ai-foundations/topics/intro-to-ai-models?page=1"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://docs.grok.com/build/agents-window/learn"
+        },
+        {
+          "label": "บท Spotting hallucinations",
+          "url": "https://learn.grok.com/learn/course/ai-foundations/topics/spotting-hallucinations?page=1"
+        }
+      ]
+    },
+    {
+      "id": "coding-agents",
+      "title": "Coding Agents",
+      "track": "Grok Build",
+      "reading_scope": "อ่านครบ 7 บทในแท็บ Read it!; ไม่ได้ดูวิดีโอเต็ม",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/coding-agents.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/coding-agents.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/coding-agents"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/course/coding-agents/coding-agents/reviewing-and-testing-code?page=1"
+        }
+      ]
+    },
+    {
+      "id": "directing-agents",
+      "title": "Directing Agents",
+      "track": "Grok Build",
+      "reading_scope": "อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/directing-agents.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/directing-agents.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/directing-agents"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/choose-how-to-split-a-task-across-agents?page=1"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/run-a-task-with-multitask-and-review-the-result?page=1"
+        }
+      ]
+    },
+    {
+      "id": "getting-started-with-grok-build",
+      "title": "Getting Started With Grok Build",
+      "track": "Grok Build",
+      "reading_scope": "อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/getting-started-with-grok-build.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/getting-started-with-grok-build.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/getting-started-with-grok-build"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/match-the-mode-to-the-task?page=1"
+        }
+      ]
+    },
+    {
+      "id": "cloud-agents-and-automations",
+      "title": "Cloud Agents and Automations",
+      "track": "Grok Build",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/cloud-agents-and-automations.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/cloud-agents-and-automations.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/cloud-agents-and-automations-building-a-self-driving-codebase"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/cloud-agents-and-automations-building-a-self-driving-codebase/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    },
+    {
+      "id": "grok-build-for-admins",
+      "title": "Grok Build for Admins",
+      "track": "Grok Build",
+      "reading_scope": "อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-build-for-admins.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-build-for-admins.md",
+      "sources": [
+        {
+          "label": "Session notes ผู้สอน",
+          "url": "https://learn.grok.com/learn/course/grok-build-for-admins/watch-the-recorded-webinar/session-notes?page=1"
+        },
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-build-for-admins"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://docs.grok.com/build/agents-window/enterprise/organization-groups"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://docs.grok.com/build/agents-window/enterprise/compliance-and-monitoring"
+        }
+      ]
+    },
+    {
+      "id": "model-selection-and-token-efficiency",
+      "title": "Model Selection and Token Efficiency",
+      "track": "Grok Build",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/model-selection-and-token-efficiency.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/model-selection-and-token-efficiency.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/model-selection-token-efficiency"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/model-selection-token-efficiency/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    },
+    {
+      "id": "rules-skills-and-mcps",
+      "title": "Rules, Skills, and MCPs",
+      "track": "Grok Build",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/rules-skills-and-mcps.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/rules-skills-and-mcps.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/rules-skills-and-mcps"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/rules-skills-and-mcps/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    },
+    {
+      "id": "getting-started-with-grok-bot-in-5-steps",
+      "title": "Getting Started With Grok Bot in 5 Steps",
+      "track": "Grok Bot",
+      "reading_scope": "บทความสาธารณะ: ทั้งห้าขั้น",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/getting-started-with-grok-bot-in-5-steps.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/getting-started-with-grok-bot-in-5-steps.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/getting-started-with-grok-bot-in-5-steps"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/article/getting-started-with-grok-bot-in-5-steps"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-best-practices",
+      "title": "Grok Bot Best Practices",
+      "track": "Grok Bot",
+      "reading_scope": "บทความสาธารณะ",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-best-practices.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-best-practices.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-best-practices"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/article/grok-bot-best-practices"
+        }
+      ]
+    },
+    {
+      "id": "introduction-to-grok-bot",
+      "title": "Introduction to Grok Bot",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน 16 บทเนื้อหาที่แสดงในระบบ; ไม่ทำ quiz หรือรับ badge",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/introduction-to-grok-bot.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/introduction-to-grok-bot.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/introduction-to-grok-bot"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/finish-one-real-task-end-to-end?page=1"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://learn.grok.com/learn/course/introduction-to-grok-bot/stay-safe-and-share-what-works/test-a-workflow-before-you-trust-it?page=1"
+        }
+      ]
+    },
+    {
+      "id": "meet-grok-bot",
+      "title": "Meet Grok Bot: Your Team of AI Agents",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/meet-grok-bot.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/meet-grok-bot.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/meet-grok-bot-your-team-of-ai-agents"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/meet-grok-bot-your-team-of-ai-agents/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-for-admins",
+      "title": "Grok Bot for Admins",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอนและเอกสารควบคุมเครือข่าย; ไม่ได้ดูวิดีโอเต็ม",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-admins.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-admins.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-for-admins"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-admins/watch-the-recorded-webinar/session-notes?page=1"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://docs.grok.com/grok-bot/security/network-and-connectivity"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-for-enterprise-teams",
+      "title": "Grok Bot for Enterprise Teams",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-enterprise-teams.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-enterprise-teams.md",
+      "sources": [
+        {
+          "label": "Session notes ผู้สอน",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-enterprise-teams/watch-the-recorded-webinar/session-notes?page=1"
+        },
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-for-enterprise-teams"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://www.youtube.com/watch?v=jcKcAfJtTlk"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://docs.grok.com/grok-bot/team-bots"
+        }
+      ]
+    },
+    {
+      "id": "ship-code-at-scale",
+      "title": "Ship Code at Scale with Grok Bot and Cursor",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/ship-code-at-scale.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/ship-code-at-scale.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/ship-code-at-scale-with-grok-bot-and-cursor"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/ship-code-at-scale-with-grok-bot-and-cursor/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-for-customer-support",
+      "title": "Grok Bot for Customer Support",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-customer-support.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-customer-support.md",
+      "sources": [
+        {
+          "label": "Session notes ผู้สอน",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-customer-support/watch-the-recorded-webinar/session-notes?page=1"
+        },
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-for-customer-support"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://grok.com/guides/bot/grok-bot-for-support"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://grok.com/news/grok-bot-customer-support"
+        },
+        {
+          "label": "หลักฐานประกอบ 3",
+          "url": "https://www.youtube.com/watch?v=BSB--jUnx9U"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-for-financial-services",
+      "title": "Grok Bot for Financial Services",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-financial-services.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-financial-services.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-for-financial-services"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-financial-services/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-for-gtm",
+      "title": "Grok Bot for GTM",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-gtm.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-gtm.md",
+      "sources": [
+        {
+          "label": "Session notes ผู้สอน",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-gtm-from-prospecting-to-customer-calls/watch-the-recorded-webinar/session-notes?page=1"
+        },
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-for-gtm-from-prospecting-to-customer-calls"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://grok.com/guides/bot/grok-bot-for-gtm"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://www.youtube.com/watch?v=JZQsf5AXEig"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-for-marketing",
+      "title": "Grok Bot for Marketing",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน 15 หน้าบทเรียนรวมคำแนะนำแบบฝึก 4 หน้า; ไม่ทำแบบฝึกหรือ quiz",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-marketing.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/grok-bot-for-marketing.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/grok-bot-for-marketing"
+        },
+        {
+          "label": "หลักฐานประกอบ 1",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/turn-doc-comments-into-a-revised-brief?page=1"
+        },
+        {
+          "label": "หลักฐานประกอบ 2",
+          "url": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/build-the-page-and-paused-ad-shell?page=1"
+        }
+      ]
+    },
+    {
+      "id": "spacexsi-for-higher-education",
+      "title": "SpaceXSI for Higher Education",
+      "track": "Grok Bot",
+      "reading_scope": "อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม",
+      "html_url": "https://vestearth.github.io/grok-university-notes/notes/spacexsi-for-higher-education.html",
+      "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/spacexsi-for-higher-education.md",
+      "sources": [
+        {
+          "label": "หน้าคอร์ส",
+          "url": "https://learn.grok.com/courses/spacexsi-for-higher-education"
+        },
+        {
+          "label": "หลักฐานประกอบ 1 · Session notes",
+          "url": "https://learn.grok.com/learn/course/spacexsi-for-higher-education/watch-the-recorded-webinar/session-notes?page=1"
+        }
+      ]
+    }
+  ]
+}

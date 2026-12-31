@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ต่อ UI ของคุณเอง · Grok University Notes</title>
+  <meta name="description" content="โน้ตสรุป Grok University สำหรับคนอ่าน และสำหรับ UI ที่ดึงข้อมูลไปแสดงเอง">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="alternate" type="application/json" href="data/catalog.json" title="Catalog JSON">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Grok University Notes</a>
+      <nav class="nav" aria-label="หลัก"><a href="index.html">หน้าแรก</a><a href="overview.html">สรุปที่ใช้กับงานจริง</a><a href="catalog.html">สารบัญ</a><a href="connect.html" aria-current="page">ต่อ UI ของคุณเอง</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    
+    <h1>ต่อ UI ของคุณเอง</h1>
+    <p>ถ้าไม่ต้องการใช้หน้าอ่านนี้ ให้ดึงไฟล์ด้านล่างไปแสดงในแอป เว็บ หรือเอเจนต์ของคุณเองได้ GitHub Pages ส่ง <code>Access-Control-Allow-Origin: *</code> สำหรับไฟล์สาธารณะชุดนี้</p>
+    <ul class="machine">
+      <li>สารบัญแบบย่อ: <a href="data/catalog.json">https://vestearth.github.io/grok-university-notes/data/catalog.json</a></li>
+      <li>โน้ตเต็มพร้อมสาระสำคัญ: <a href="data/notes.json">https://vestearth.github.io/grok-university-notes/data/notes.json</a></li>
+      <li>รายการสำหรับเอเจนต์: <a href="llms.txt">https://vestearth.github.io/grok-university-notes/llms.txt</a></li>
+      <li>Markdown รายไฟล์ เช่น <a href="notes/ai-foundations.md">https://vestearth.github.io/grok-university-notes/notes/ai-foundations.md</a></li>
+    </ul>
+    <h2>ลำดับที่แนะนำ</h2>
+    <ol>
+      <li>อ่าน <code>catalog.json</code> เพื่อได้ชื่อ ขอบเขต และลิงก์</li>
+      <li>ถ้าต้องการเนื้อหาทั้งชุด ให้ใช้ <code>notes.json</code></li>
+      <li>ถ้าต้องการทีละเรื่อง ให้ดึงไฟล์ Markdown ของรายการนั้น</li>
+    </ol>
+    <p>ชุดนี้ยังไม่ใช่ MCP server เพราะหน้านี้เป็นไฟล์นิ่งบน GitHub Pages ผู้ใช้ที่ต้องการต่อแบบ MCP ต้องมีเซิร์ฟเวอร์แยกในภายหลัง</p>
+    
+  </main>
+  <footer class="site-footer">
+    <div class="wrap muted">
+      โน้ตส่วนตัวเพื่อการแบ่งปัน ไม่ใช่คอร์สทางการ · อ่านต้นทางที่ <a href="https://learn.grok.com/catalog">learn.grok.com/catalog</a>
+    </div>
+  </footer>
+</body>
+</html>

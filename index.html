@@ -4,52 +4,42 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Grok University Notes</title>
-  <style>
-    :root { color-scheme: light dark; }
-    body { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.55; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; }
-    a { color: inherit; }
-    .muted { opacity: 0.75; }
-    li { margin: 0.35rem 0; }
-  </style>
+  <meta name="description" content="โน้ตสรุป Grok University สำหรับคนอ่าน และสำหรับ UI ที่ดึงข้อมูลไปแสดงเอง">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="alternate" type="application/json" href="data/catalog.json" title="Catalog JSON">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
 </head>
 <body>
-  <h1>Grok University Notes</h1>
-  <p>โน้ตสรุป 22 รายการ สำหรับคนที่อยากใช้ AI ทำงานจริง อ่านเมื่อ 13 ธันวาคม 2026 จากบทความ บทเรียนข้อความ หรือ Session notes ของผู้สอน</p>
-  <p class="muted">ไม่ใช่คอร์สทางการ อ่านต้นทางที่ <a href="https://learn.grok.com/catalog">learn.grok.com/catalog</a></p>
-  <p><a href="overview.md">สรุปที่ใช้กับงานจริง</a> · <a href="catalog.md">สารบัญทั้งหมด</a></p>
-
-  <h2>AI Fluency</h2>
-  <ul>
-    <li><a href="notes/ai-adoption-maturity-model.md">AI Adoption Maturity Model</a></li>
-    <li><a href="notes/ai-durable-skills-framework.md">AI Durable Skills Framework</a></li>
-    <li><a href="notes/ai-foundations.md">AI Foundations</a></li>
-  </ul>
-
-  <h2>Grok Build</h2>
-  <ul>
-    <li><a href="notes/coding-agents.md">Coding Agents</a></li>
-    <li><a href="notes/directing-agents.md">Directing Agents</a></li>
-    <li><a href="notes/getting-started-with-grok-build.md">Getting Started With Grok Build</a></li>
-    <li><a href="notes/cloud-agents-and-automations.md">Cloud Agents and Automations</a></li>
-    <li><a href="notes/grok-build-for-admins.md">Grok Build for Admins</a></li>
-    <li><a href="notes/model-selection-and-token-efficiency.md">Model Selection and Token Efficiency</a></li>
-    <li><a href="notes/rules-skills-and-mcps.md">Rules, Skills, and MCPs</a></li>
-  </ul>
-
-  <h2>Grok Bot</h2>
-  <ul>
-    <li><a href="notes/getting-started-with-grok-bot-in-5-steps.md">Getting Started With Grok Bot in 5 Steps</a></li>
-    <li><a href="notes/grok-bot-best-practices.md">Grok Bot Best Practices</a></li>
-    <li><a href="notes/introduction-to-grok-bot.md">Introduction to Grok Bot</a></li>
-    <li><a href="notes/meet-grok-bot.md">Meet Grok Bot</a></li>
-    <li><a href="notes/grok-bot-for-admins.md">Grok Bot for Admins</a></li>
-    <li><a href="notes/grok-bot-for-enterprise-teams.md">Grok Bot for Enterprise Teams</a></li>
-    <li><a href="notes/ship-code-at-scale.md">Ship Code at Scale with Grok Bot and Cursor</a></li>
-    <li><a href="notes/grok-bot-for-customer-support.md">Grok Bot for Customer Support</a></li>
-    <li><a href="notes/grok-bot-for-financial-services.md">Grok Bot for Financial Services</a></li>
-    <li><a href="notes/grok-bot-for-gtm.md">Grok Bot for GTM</a></li>
-    <li><a href="notes/grok-bot-for-marketing.md">Grok Bot for Marketing</a></li>
-    <li><a href="notes/spacexsi-for-higher-education.md">SpaceXSI for Higher Education</a></li>
-  </ul>
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Grok University Notes</a>
+      <nav class="nav" aria-label="หลัก"><a href="index.html" aria-current="page">หน้าแรก</a><a href="overview.html">สรุปที่ใช้กับงานจริง</a><a href="catalog.html">สารบัญ</a><a href="connect.html">ต่อ UI ของคุณเอง</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    
+    <h1>อ่านโน้ต Grok University ได้ทันที</h1>
+    <p class="lede">สรุป 22 รายการ สำหรับคนที่อยากใช้ AI ทำงานจริง อ่านเมื่อ 13 ธันวาคม 2026 จากบทความ บทเรียนข้อความ หรือ Session notes ของผู้สอน</p>
+    <p class="muted">ไม่ได้ดูบันทึกวิดีโอเต็ม ไม่ได้ทำแบบทดสอบ และไม่ได้ขอ badge</p>
+    <p><a href="overview.html">เริ่มจากสรุปที่ใช้กับงานจริง</a> · <a href="catalog.html">เปิดสารบัญ 22 รายการ</a></p>
+    <h2>เลือกตามสาย</h2>
+    <ul class="card-list">
+      <li><a class="title" href="catalog.html#ai-fluency">AI Fluency</a><span class="scope">พื้นฐานโมเดล ทักษะที่ใช้ข้ามเครื่องมือ และระดับการมอบหมายงาน</span></li>
+      <li><a class="title" href="catalog.html#grok-build">Grok Build</a><span class="scope">สั่งงานเอเจนต์ ตรวจโค้ด เลือกโมเดล และตั้งค่าทีม</span></li>
+      <li><a class="title" href="catalog.html#grok-bot">Grok Bot</a><span class="scope">ตั้งบอทประจำ งานทีม และงานเฉพาะทาง เช่น support หรือ GTM</span></li>
+    </ul>
+    <h2>ถ้าจะใช้ UI ของคุณเอง</h2>
+    <p>ดึง <a href="data/catalog.json">catalog.json</a> หรือ <a href="data/notes.json">notes.json</a> ไปแสดงในแอปหรือเอเจนต์ได้ รายละเอียดอยู่ที่หน้า <a href="connect.html">ต่อ UI ของคุณเอง</a></p>
+    
+  </main>
+  <footer class="site-footer">
+    <div class="wrap muted">
+      โน้ตส่วนตัวเพื่อการแบ่งปัน ไม่ใช่คอร์สทางการ · อ่านต้นทางที่ <a href="https://learn.grok.com/catalog">learn.grok.com/catalog</a>
+    </div>
+  </footer>
 </body>
 </html>

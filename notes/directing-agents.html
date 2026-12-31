@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Directing Agents · Grok University Notes</title>
+  <meta name="description" content="โน้ตสรุป Grok University สำหรับคนอ่าน และสำหรับ UI ที่ดึงข้อมูลไปแสดงเอง">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="alternate" type="application/json" href="../data/catalog.json" title="Catalog JSON">
+  <link rel="alternate" type="text/plain" href="../llms.txt" title="llms.txt">
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Grok University Notes</a>
+      <nav class="nav" aria-label="หลัก"><a href="../index.html">หน้าแรก</a><a href="../overview.html">สรุปที่ใช้กับงานจริง</a><a href="../catalog.html">สารบัญ</a><a href="../connect.html">ต่อ UI ของคุณเอง</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>Directing Agents</h1>
+<p><strong>สาย:</strong> Grok Build</p>
+<p><strong>ขอบเขตที่อ่าน:</strong> อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz</p>
+<h2>สาระสำคัญ</h2>
+<ul><li>ส่งไฟล์หรือผลเทสต์ที่จำเป็นแทนให้ agent ค้นทั้ง repo</li><li>เลือก pipeline สำหรับงานที่ต้องรอผลก่อนหน้า และใช้ coordinator กับงานที่แยกเจ้าของและ interface ได้</li><li>Multitask ของ Grok Build ใช้ checkout ร่วมเป็นค่าเริ่มต้น พอมีโอกาสแก้ไฟล์ชนกันให้แยก worktree และตรวจผลรวม</li><li>เมื่อ context โต ให้ย้ายที่ checkpoint พร้อม root cause ที่ยืนยันแล้วและแผนปัจจุบัน ไม่เอางานครั้งเดียวมาทำเป็น skill และทดสอบ skill ก่อนแชร์ใน repo</li></ul>
+<h2>Sources</h2>
+<ul><li><a href="https://learn.grok.com/courses/directing-agents">หน้าคอร์ส</a></li><li><a href="https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/choose-how-to-split-a-task-across-agents?page=1">หลักฐานประกอบ 1</a></li><li><a href="https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/run-a-task-with-multitask-and-review-the-result?page=1">หลักฐานประกอบ 2</a></li></ul>
+<hr>
+<p>กลับไปที่ <a href="../catalog.html">สารบัญ</a> · <a href="../index.html">หน้าแรก</a></p><p class="muted">ไฟล์สำหรับเครื่องอ่าน: <a href="directing-agents.md">Markdown</a> · <a href="../data/notes.json">notes.json</a></p><nav class="pager" aria-label="โน้ตก่อนหน้าและถัดไป"><a href="coding-agents.html">ก่อนหน้า: Coding Agents</a><a href="getting-started-with-grok-build.html">ถัดไป: Getting Started With Grok Build</a></nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap muted">
+      โน้ตส่วนตัวเพื่อการแบ่งปัน ไม่ใช่คอร์สทางการ · อ่านต้นทางที่ <a href="https://learn.grok.com/catalog">learn.grok.com/catalog</a>
+    </div>
+  </footer>
+</body>
+</html>
