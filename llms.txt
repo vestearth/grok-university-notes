@@ -11,7 +11,7 @@
 ## Notes
 - [AI Adoption Maturity Model](https://vestearth.github.io/grok-university-notes/notes/ai-adoption-maturity-model.md): บทความสาธารณะ
 - [AI Durable Skills Framework](https://vestearth.github.io/grok-university-notes/notes/ai-durable-skills-framework.md): บทความสาธารณะ: โครงสร้างและตัวอย่าง
-- [AI Foundations](https://vestearth.github.io/grok-university-notes/notes/ai-foundations.md): อ่านครบ 6 บทในแท็บ Read it และผ่าน quiz 10/10 เมื่อ 31 ธ.ค. 2026; ไม่ได้ดูวิดีโอเต็ม
+- [AI Foundations](https://vestearth.github.io/grok-university-notes/notes/ai-foundations.md): อ่านครบ 6 บทในแท็บ Read it; คอร์สขึ้น Completed; หน้าผลสอบในรอบ 31 ธ.ค. 2026 แสดง 10/10; ไม่ได้ดูวิดีโอเต็ม
 - [Coding Agents](https://vestearth.github.io/grok-university-notes/notes/coding-agents.md): อ่านครบ 7 บทในแท็บ Read it และคอร์สขึ้น Completed เมื่อ 1 ม.ค. 2027; ไม่ได้ดูวิดีโอเต็ม
 - [Directing Agents](https://vestearth.github.io/grok-university-notes/notes/directing-agents.md): อ่านครบ 12 บท และผ่าน quiz 10/10 เมื่อ 1 ม.ค. 2027
 - [Getting Started With Grok Build](https://vestearth.github.io/grok-university-notes/notes/getting-started-with-grok-build.md): อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz

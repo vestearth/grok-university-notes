@@ -10,7 +10,7 @@
 | --- | --- |
 | [AI Adoption Maturity Model](notes/ai-adoption-maturity-model.md) | บทความสาธารณะ |
 | [AI Durable Skills Framework](notes/ai-durable-skills-framework.md) | บทความสาธารณะ: โครงสร้างและตัวอย่าง |
-| [AI Foundations](notes/ai-foundations.md) | อ่านครบ 6 บทในแท็บ Read it และผ่าน quiz 10/10 เมื่อ 31 ธ.ค. 2026; ไม่ได้ดูวิดีโอเต็ม |
+| [AI Foundations](notes/ai-foundations.md) | อ่านครบ 6 บทในแท็บ Read it; คอร์สขึ้น Completed; หน้าผลสอบในรอบ 31 ธ.ค. 2026 แสดง 10/10; ไม่ได้ดูวิดีโอเต็ม |
 
 ## Grok Build
 

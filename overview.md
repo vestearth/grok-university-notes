@@ -23,7 +23,7 @@
 รายการที่ขึ้น Completed:
 - AI Adoption Maturity Model
 - AI Durable Skills Framework
-- AI Foundations สอบได้ 10/10
+- AI Foundations คอร์สขึ้น Completed; หน้าผลสอบในรอบ 31 ธ.ค. 2026 แสดง 10/10
 - Coding Agents อ่านครบ 7 บทในแท็บ Read it คอร์สนี้ไม่มี quiz
 - Directing Agents สอบได้ 10/10
 - Getting Started With Grok Bot in 5 Steps
