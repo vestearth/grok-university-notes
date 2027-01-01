@@ -1,6 +1,8 @@
 # สารบัญ Grok University
 
-แคตตาล็อก ณ 13 ธันวาคม 2026 มี 22 รายการ แต่ละรายการมีขอบเขตที่อ่านกำกับไว้
+แคตตาล็อก ณ 31 ธันวาคม 2026 ยังมี 22 รายการ แต่ละรายการมีขอบเขตที่อ่านกำกับไว้
+
+ตรวจซ้ำวันที่นี้แล้ว รายการในแคตตาล็อกยังชุดเดิม Session notes ของ Grok Build for Admins, Grok Bot for Enterprise Teams, Grok Bot for Customer Support และ Grok Bot for GTM ต้องลงทะเบียนก่อนอ่านได้เมื่อไม่ได้เข้าบัญชี
 
 ## AI Fluency
 
@@ -8,14 +10,14 @@
 | --- | --- |
 | [AI Adoption Maturity Model](notes/ai-adoption-maturity-model.md) | บทความสาธารณะ |
 | [AI Durable Skills Framework](notes/ai-durable-skills-framework.md) | บทความสาธารณะ: โครงสร้างและตัวอย่าง |
-| [AI Foundations](notes/ai-foundations.md) | อ่านครบ 6 บทในแท็บ Read it รวม Spotting hallucinations; ไม่ทำ quiz |
+| [AI Foundations](notes/ai-foundations.md) | อ่านครบ 6 บทในแท็บ Read it และผ่าน quiz 10/10 เมื่อ 31 ธ.ค. 2026; ไม่ได้ดูวิดีโอเต็ม |
 
 ## Grok Build
 
 | รายการ | ขอบเขตที่อ่าน |
 | --- | --- |
-| [Coding Agents](notes/coding-agents.md) | อ่านครบ 7 บทในแท็บ Read it!; ไม่ได้ดูวิดีโอเต็ม |
-| [Directing Agents](notes/directing-agents.md) | อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz |
+| [Coding Agents](notes/coding-agents.md) | อ่านครบ 7 บทในแท็บ Read it และคอร์สขึ้น Completed เมื่อ 1 ม.ค. 2027; ไม่ได้ดูวิดีโอเต็ม |
+| [Directing Agents](notes/directing-agents.md) | อ่านครบ 12 บท และผ่าน quiz 10/10 เมื่อ 1 ม.ค. 2027 |
 | [Getting Started With Grok Build](notes/getting-started-with-grok-build.md) | อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz |
 | [Cloud Agents and Automations](notes/cloud-agents-and-automations.md) | อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม |
 | [Grok Build for Admins](notes/grok-build-for-admins.md) | อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม |
@@ -28,7 +30,7 @@
 | --- | --- |
 | [Getting Started With Grok Bot in 5 Steps](notes/getting-started-with-grok-bot-in-5-steps.md) | บทความสาธารณะ: ทั้งห้าขั้น |
 | [Grok Bot Best Practices](notes/grok-bot-best-practices.md) | บทความสาธารณะ |
-| [Introduction to Grok Bot](notes/introduction-to-grok-bot.md) | อ่าน 16 บทเนื้อหาที่แสดงในระบบ; ไม่ทำ quiz หรือรับ badge |
+| [Introduction to Grok Bot](notes/introduction-to-grok-bot.md) | อ่าน 16 บท และผ่าน quiz 10/10 เมื่อ 1 ม.ค. 2027; ไม่ได้รับ badge |
 | [Meet Grok Bot: Your Team of AI Agents](notes/meet-grok-bot.md) | อ่าน Session notes ผู้สอน; ไม่ได้ดูวิดีโอเต็ม |
 | [Grok Bot for Admins](notes/grok-bot-for-admins.md) | อ่าน Session notes ผู้สอนและเอกสารควบคุมเครือข่าย; ไม่ได้ดูวิดีโอเต็ม |
 | [Grok Bot for Enterprise Teams](notes/grok-bot-for-enterprise-teams.md) | อ่าน Session notes ผู้สอนหลังเข้าบัญชี; ไม่ได้ดูวิดีโอเต็ม |

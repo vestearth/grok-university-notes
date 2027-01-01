@@ -95,7 +95,7 @@
       "id": "ai-foundations",
       "title": "AI Foundations",
       "track": "AI Fluency",
-      "reading_scope": "อ่านครบ 6 บทในแท็บ Read it รวม Spotting hallucinations; ไม่ทำ quiz",
+      "reading_scope": "อ่านครบ 6 บทในแท็บ Read it และผ่าน quiz 10/10 เมื่อ 31 ธ.ค. 2026; ไม่ได้ดูวิดีโอเต็ม",
       "html_url": "https://vestearth.github.io/grok-university-notes/notes/ai-foundations.html",
       "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/ai-foundations.md",
       "sources": [
@@ -121,7 +121,7 @@
       "id": "coding-agents",
       "title": "Coding Agents",
       "track": "Grok Build",
-      "reading_scope": "อ่านครบ 7 บทในแท็บ Read it!; ไม่ได้ดูวิดีโอเต็ม",
+      "reading_scope": "อ่านครบ 7 บทในแท็บ Read it และคอร์สขึ้น Completed เมื่อ 1 ม.ค. 2027; ไม่ได้ดูวิดีโอเต็ม",
       "html_url": "https://vestearth.github.io/grok-university-notes/notes/coding-agents.html",
       "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/coding-agents.md",
       "sources": [
@@ -139,7 +139,7 @@
       "id": "directing-agents",
       "title": "Directing Agents",
       "track": "Grok Build",
-      "reading_scope": "อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz",
+      "reading_scope": "อ่านครบ 12 บท และผ่าน quiz 10/10 เมื่อ 1 ม.ค. 2027",
       "html_url": "https://vestearth.github.io/grok-university-notes/notes/directing-agents.html",
       "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/directing-agents.md",
       "sources": [
@@ -295,7 +295,7 @@
       "id": "introduction-to-grok-bot",
       "title": "Introduction to Grok Bot",
       "track": "Grok Bot",
-      "reading_scope": "อ่าน 16 บทเนื้อหาที่แสดงในระบบ; ไม่ทำ quiz หรือรับ badge",
+      "reading_scope": "อ่าน 16 บท และผ่าน quiz 10/10 เมื่อ 1 ม.ค. 2027; ไม่ได้รับ badge",
       "html_url": "https://vestearth.github.io/grok-university-notes/notes/introduction-to-grok-bot.html",
       "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/introduction-to-grok-bot.md",
       "sources": [

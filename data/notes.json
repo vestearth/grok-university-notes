@@ -54,13 +54,13 @@
       "id": "ai-foundations",
       "title": "AI Foundations",
       "track": "AI Fluency",
-      "reading_scope": "อ่านครบ 6 บทในแท็บ Read it รวม Spotting hallucinations; ไม่ทำ quiz",
+      "reading_scope": "อ่านครบ 6 บทในแท็บ Read it และผ่าน quiz 10/10 เมื่อ 31 ธ.ค. 2026; ไม่ได้ดูวิดีโอเต็ม",
       "key_points": [
         "โมเดลให้ผลต่างกันได้แม้โจทย์เหมือนเดิม และความมั่นใจของคำตอบไม่ใช่หลักฐาน ในบท Spotting hallucinations ตัวอย่างคือ method ที่ชื่อดูเข้ากับไลบรารีแต่ไม่มีจริง, import ผิดแพ็กเกจ และ config ที่ไม่มีผล ให้เทียบกับ docs ของเวอร์ชันจริง แล้วส่งผลรันหรือ error กลับเป็นหลักฐาน แยกงานนับหรืองานคำนวณแบบเป๊ะให้โปรแกรมทำ",
         "บริบทคือสิ่งที่โมเดลเห็นในรอบนั้น รวมไฟล์ ผลเครื่องมือ และประวัติตามที่แอปส่งเข้าไป ควรแยก input, cached input และ output ในการวัด",
         "โมเดลเสนอคำขอใช้เครื่องมือ แต่แอปเป็นผู้ตรวจและรัน; agent ทำวงจรเลือกเครื่องมือ อ่านผล และหยุดตามเกณฑ์"
       ],
-      "markdown": "# AI Foundations\n\n**สาย:** AI Fluency  \n**ขอบเขตที่อ่าน:** อ่านครบ 6 บทในแท็บ Read it รวม Spotting hallucinations; ไม่ทำ quiz\n\n## สาระสำคัญ\n\n- โมเดลให้ผลต่างกันได้แม้โจทย์เหมือนเดิม และความมั่นใจของคำตอบไม่ใช่หลักฐาน ในบท Spotting hallucinations ตัวอย่างคือ method ที่ชื่อดูเข้ากับไลบรารีแต่ไม่มีจริง, import ผิดแพ็กเกจ และ config ที่ไม่มีผล ให้เทียบกับ docs ของเวอร์ชันจริง แล้วส่งผลรันหรือ error กลับเป็นหลักฐาน แยกงานนับหรืองานคำนวณแบบเป๊ะให้โปรแกรมทำ\n- บริบทคือสิ่งที่โมเดลเห็นในรอบนั้น รวมไฟล์ ผลเครื่องมือ และประวัติตามที่แอปส่งเข้าไป ควรแยก input, cached input และ output ในการวัด\n- โมเดลเสนอคำขอใช้เครื่องมือ แต่แอปเป็นผู้ตรวจและรัน; agent ทำวงจรเลือกเครื่องมือ อ่านผล และหยุดตามเกณฑ์\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/ai-foundations)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/ai-foundations/topics/intro-to-ai-models?page=1)\n- [หลักฐานประกอบ 2](https://docs.grok.com/build/agents-window/learn)\n- [บท Spotting hallucinations](https://learn.grok.com/learn/course/ai-foundations/topics/spotting-hallucinations?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "markdown": "# AI Foundations\n\n**สาย:** AI Fluency  \n**ขอบเขตที่อ่าน:** อ่านครบ 6 บทในแท็บ Read it และผ่าน quiz 10/10 เมื่อ 31 ธ.ค. 2026; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- โมเดลให้ผลต่างกันได้แม้โจทย์เหมือนเดิม และความมั่นใจของคำตอบไม่ใช่หลักฐาน ในบท Spotting hallucinations ตัวอย่างคือ method ที่ชื่อดูเข้ากับไลบรารีแต่ไม่มีจริง, import ผิดแพ็กเกจ และ config ที่ไม่มีผล ให้เทียบกับ docs ของเวอร์ชันจริง แล้วส่งผลรันหรือ error กลับเป็นหลักฐาน แยกงานนับหรืองานคำนวณแบบเป๊ะให้โปรแกรมทำ\n- บริบทคือสิ่งที่โมเดลเห็นในรอบนั้น รวมไฟล์ ผลเครื่องมือ และประวัติตามที่แอปส่งเข้าไป ควรแยก input, cached input และ output ในการวัด\n- โมเดลเสนอคำขอใช้เครื่องมือ แต่แอปเป็นผู้ตรวจและรัน; agent ทำวงจรเลือกเครื่องมือ อ่านผล และหยุดตามเกณฑ์\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/ai-foundations)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/ai-foundations/topics/intro-to-ai-models?page=1)\n- [หลักฐานประกอบ 2](https://docs.grok.com/build/agents-window/learn)\n- [บท Spotting hallucinations](https://learn.grok.com/learn/course/ai-foundations/topics/spotting-hallucinations?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
       "html_url": "https://vestearth.github.io/grok-university-notes/notes/ai-foundations.html",
       "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/ai-foundations.md",
       "sources": [
@@ -86,14 +86,14 @@
       "id": "coding-agents",
       "title": "Coding Agents",
       "track": "Grok Build",
-      "reading_scope": "อ่านครบ 7 บทในแท็บ Read it!; ไม่ได้ดูวิดีโอเต็ม",
+      "reading_scope": "อ่านครบ 7 บทในแท็บ Read it และคอร์สขึ้น Completed เมื่อ 1 ม.ค. 2027; ไม่ได้ดูวิดีโอเต็ม",
       "key_points": [
         "เริ่มด้วยแผนที่ codebase จากไฟล์จริง ก่อนแบ่งงานเป็นช่วงที่ตรวจรับได้",
         "ให้ agent เสนอและพิสูจน์สมมติฐานเมื่อแก้บั๊ก ดู diff ทั้งชุดก่อนขอ peer review",
         "CI ผ่านไม่รับรองว่าจับ edge case ได้หรือไม่เกิดการทำ logic ซ้ำ ใช้มาตรฐานเดียวกับโค้ดของคน",
         "เมื่อรู้ชื่อ symbol ให้ค้นตรงเพื่อยืนยัน แล้วใช้ semantic search เพื่อทำแผนที่ส่วนที่ยังไม่รู้; หั่นแผนเป็น milestone ที่มีคำสั่งตรวจ และเริ่ม debug จากกรณีเล็กสุดที่ทำซ้ำอาการได้"
       ],
-      "markdown": "# Coding Agents\n\n**สาย:** Grok Build  \n**ขอบเขตที่อ่าน:** อ่านครบ 7 บทในแท็บ Read it!; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- เริ่มด้วยแผนที่ codebase จากไฟล์จริง ก่อนแบ่งงานเป็นช่วงที่ตรวจรับได้\n- ให้ agent เสนอและพิสูจน์สมมติฐานเมื่อแก้บั๊ก ดู diff ทั้งชุดก่อนขอ peer review\n- CI ผ่านไม่รับรองว่าจับ edge case ได้หรือไม่เกิดการทำ logic ซ้ำ ใช้มาตรฐานเดียวกับโค้ดของคน\n\n- เมื่อรู้ชื่อ symbol ให้ค้นตรงเพื่อยืนยัน แล้วใช้ semantic search เพื่อทำแผนที่ส่วนที่ยังไม่รู้; หั่นแผนเป็น milestone ที่มีคำสั่งตรวจ และเริ่ม debug จากกรณีเล็กสุดที่ทำซ้ำอาการได้\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/coding-agents)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/coding-agents/coding-agents/reviewing-and-testing-code?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "markdown": "# Coding Agents\n\n**สาย:** Grok Build  \n**ขอบเขตที่อ่าน:** อ่านครบ 7 บทในแท็บ Read it และคอร์สขึ้น Completed เมื่อ 1 ม.ค. 2027; ไม่ได้ดูวิดีโอเต็ม\n\n## สาระสำคัญ\n\n- เริ่มด้วยแผนที่ codebase จากไฟล์จริง ก่อนแบ่งงานเป็นช่วงที่ตรวจรับได้\n- ให้ agent เสนอและพิสูจน์สมมติฐานเมื่อแก้บั๊ก ดู diff ทั้งชุดก่อนขอ peer review\n- CI ผ่านไม่รับรองว่าจับ edge case ได้หรือไม่เกิดการทำ logic ซ้ำ ใช้มาตรฐานเดียวกับโค้ดของคน\n\n- เมื่อรู้ชื่อ symbol ให้ค้นตรงเพื่อยืนยัน แล้วใช้ semantic search เพื่อทำแผนที่ส่วนที่ยังไม่รู้; หั่นแผนเป็น milestone ที่มีคำสั่งตรวจ และเริ่ม debug จากกรณีเล็กสุดที่ทำซ้ำอาการได้\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/coding-agents)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/coding-agents/coding-agents/reviewing-and-testing-code?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
       "html_url": "https://vestearth.github.io/grok-university-notes/notes/coding-agents.html",
       "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/coding-agents.md",
       "sources": [
@@ -111,14 +111,14 @@
       "id": "directing-agents",
       "title": "Directing Agents",
       "track": "Grok Build",
-      "reading_scope": "อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz",
+      "reading_scope": "อ่านครบ 12 บท และผ่าน quiz 10/10 เมื่อ 1 ม.ค. 2027",
       "key_points": [
         "ส่งไฟล์หรือผลเทสต์ที่จำเป็นแทนให้ agent ค้นทั้ง repo",
         "เลือก pipeline สำหรับงานที่ต้องรอผลก่อนหน้า และใช้ coordinator กับงานที่แยกเจ้าของและ interface ได้",
         "Multitask ของ Grok Build ใช้ checkout ร่วมเป็นค่าเริ่มต้น พอมีโอกาสแก้ไฟล์ชนกันให้แยก worktree และตรวจผลรวม",
         "เมื่อ context โต ให้ย้ายที่ checkpoint พร้อม root cause ที่ยืนยันแล้วและแผนปัจจุบัน ไม่เอางานครั้งเดียวมาทำเป็น skill และทดสอบ skill ก่อนแชร์ใน repo"
       ],
-      "markdown": "# Directing Agents\n\n**สาย:** Grok Build  \n**ขอบเขตที่อ่าน:** อ่านครบ 12 บทเนื้อหาสาธารณะ; ไม่ทำ quiz\n\n## สาระสำคัญ\n\n- ส่งไฟล์หรือผลเทสต์ที่จำเป็นแทนให้ agent ค้นทั้ง repo\n- เลือก pipeline สำหรับงานที่ต้องรอผลก่อนหน้า และใช้ coordinator กับงานที่แยกเจ้าของและ interface ได้\n- Multitask ของ Grok Build ใช้ checkout ร่วมเป็นค่าเริ่มต้น พอมีโอกาสแก้ไฟล์ชนกันให้แยก worktree และตรวจผลรวม\n\n- เมื่อ context โต ให้ย้ายที่ checkpoint พร้อม root cause ที่ยืนยันแล้วและแผนปัจจุบัน ไม่เอางานครั้งเดียวมาทำเป็น skill และทดสอบ skill ก่อนแชร์ใน repo\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/directing-agents)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/choose-how-to-split-a-task-across-agents?page=1)\n- [หลักฐานประกอบ 2](https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/run-a-task-with-multitask-and-review-the-result?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "markdown": "# Directing Agents\n\n**สาย:** Grok Build  \n**ขอบเขตที่อ่าน:** อ่านครบ 12 บท และผ่าน quiz 10/10 เมื่อ 1 ม.ค. 2027\n\n## สาระสำคัญ\n\n- ส่งไฟล์หรือผลเทสต์ที่จำเป็นแทนให้ agent ค้นทั้ง repo\n- เลือก pipeline สำหรับงานที่ต้องรอผลก่อนหน้า และใช้ coordinator กับงานที่แยกเจ้าของและ interface ได้\n- Multitask ของ Grok Build ใช้ checkout ร่วมเป็นค่าเริ่มต้น พอมีโอกาสแก้ไฟล์ชนกันให้แยก worktree และตรวจผลรวม\n\n- เมื่อ context โต ให้ย้ายที่ checkpoint พร้อม root cause ที่ยืนยันแล้วและแผนปัจจุบัน ไม่เอางานครั้งเดียวมาทำเป็น skill และทดสอบ skill ก่อนแชร์ใน repo\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/directing-agents)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/choose-how-to-split-a-task-across-agents?page=1)\n- [หลักฐานประกอบ 2](https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/run-a-task-with-multitask-and-review-the-result?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
       "html_url": "https://vestearth.github.io/grok-university-notes/notes/directing-agents.html",
       "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/directing-agents.md",
       "sources": [
@@ -319,13 +319,13 @@
       "id": "introduction-to-grok-bot",
       "title": "Introduction to Grok Bot",
       "track": "Grok Bot",
-      "reading_scope": "อ่าน 16 บทเนื้อหาที่แสดงในระบบ; ไม่ทำ quiz หรือรับ badge",
+      "reading_scope": "อ่าน 16 บท และผ่าน quiz 10/10 เมื่อ 1 ม.ค. 2027; ไม่ได้รับ badge",
       "key_points": [
         "ใช้ Bot ประจำสำหรับงานที่ซ้ำและสรุปหน้าที่ แหล่งข้อมูล และข้อห้าม อธิบายผลลัพธ์และจุดที่ต้องรอคนตรวจ",
         "แยก connector ออกจาก browser fallback; การแยกหน้าต่างแชตไม่ได้แปลว่า Bot ส่วนตัวใช้เครื่องหรือ session คนละชุด",
         "skill คือลำดับวิธีทำ routine คือเวลา/เหตุการณ์ที่เริ่มงาน ทดสอบโจทย์คงที่ 2–3 กรณี รวมกรณีผิดพลาด ก่อนตั้งให้รันเอง"
       ],
-      "markdown": "# Introduction to Grok Bot\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** อ่าน 16 บทเนื้อหาที่แสดงในระบบ; ไม่ทำ quiz หรือรับ badge\n\n## สาระสำคัญ\n\n- ใช้ Bot ประจำสำหรับงานที่ซ้ำและสรุปหน้าที่ แหล่งข้อมูล และข้อห้าม อธิบายผลลัพธ์และจุดที่ต้องรอคนตรวจ\n- แยก connector ออกจาก browser fallback; การแยกหน้าต่างแชตไม่ได้แปลว่า Bot ส่วนตัวใช้เครื่องหรือ session คนละชุด\n- skill คือลำดับวิธีทำ routine คือเวลา/เหตุการณ์ที่เริ่มงาน ทดสอบโจทย์คงที่ 2–3 กรณี รวมกรณีผิดพลาด ก่อนตั้งให้รันเอง\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/introduction-to-grok-bot)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/finish-one-real-task-end-to-end?page=1)\n- [หลักฐานประกอบ 2](https://learn.grok.com/learn/course/introduction-to-grok-bot/stay-safe-and-share-what-works/test-a-workflow-before-you-trust-it?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
+      "markdown": "# Introduction to Grok Bot\n\n**สาย:** Grok Bot  \n**ขอบเขตที่อ่าน:** อ่าน 16 บท และผ่าน quiz 10/10 เมื่อ 1 ม.ค. 2027; ไม่ได้รับ badge\n\n## สาระสำคัญ\n\n- ใช้ Bot ประจำสำหรับงานที่ซ้ำและสรุปหน้าที่ แหล่งข้อมูล และข้อห้าม อธิบายผลลัพธ์และจุดที่ต้องรอคนตรวจ\n- แยก connector ออกจาก browser fallback; การแยกหน้าต่างแชตไม่ได้แปลว่า Bot ส่วนตัวใช้เครื่องหรือ session คนละชุด\n- skill คือลำดับวิธีทำ routine คือเวลา/เหตุการณ์ที่เริ่มงาน ทดสอบโจทย์คงที่ 2–3 กรณี รวมกรณีผิดพลาด ก่อนตั้งให้รันเอง\n\n\n\n## Sources\n\n- [หน้าคอร์ส](https://learn.grok.com/courses/introduction-to-grok-bot)\n- [หลักฐานประกอบ 1](https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/finish-one-real-task-end-to-end?page=1)\n- [หลักฐานประกอบ 2](https://learn.grok.com/learn/course/introduction-to-grok-bot/stay-safe-and-share-what-works/test-a-workflow-before-you-trust-it?page=1)\n\n---\n\nกลับไปที่ [สารบัญ](../catalog.md) · [หน้าแรก](../README.md)\n",
       "html_url": "https://vestearth.github.io/grok-university-notes/notes/introduction-to-grok-bot.html",
       "markdown_url": "https://vestearth.github.io/grok-university-notes/notes/introduction-to-grok-bot.md",
       "sources": [
